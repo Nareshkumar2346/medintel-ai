@@ -1,0 +1,75 @@
+# Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Java / Maven / Gradle
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+*.ear
+!backend/.mvn/wrapper/maven-wrapper.jar
+
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+**/.venv/
+**/venv/
+.pytest_cache/
+
+# Secrets & Local Environment Files
+.env
+*.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/application-local.properties
+
+# IDE & Editor Settings
+.idea/
+.vscode/
+**/.settings/
+**/.classpath
+**/.project
+**/.factorypath
+*.iml
+*.iws
+*.ipr
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.cache/
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Local Model Artifacts & Caches (Retained locally, excluded from Git)
+ai-service/models/local/*.gguf
+ai-service/models/local/.cache/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Local Database Backups & Dumps (Retained locally, excluded from Git)
+data/backup_medintel_db.dump
+data/backup_medintel_db.sql
+data/*.dump
+data/*.sql
+
+# Accidental Archives & Compiled Output Directories (Retained locally, excluded from Git)
+backend/bin/
+backend/src/main/java/com/medintel/backend.zip
+*.zip

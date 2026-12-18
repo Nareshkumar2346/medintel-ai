@@ -1,0 +1,1775 @@
+drug_name,cid,atc_codes,drug_name_normalized
+(R)-warfarin,54684598,B01AA03,(r)-warfarin
+(S)-Warfarin,54688261,B01AA03,(s)-warfarin
+14-Panel Toxicology Medicated Collection System,3014024,,14-panel toxicology medicated collection system
+3% Sodium Chloride,5234,,3% sodium chloride
+Abacavir,441300,J05AF06,abacavir
+ABACAVIR and LAMIVUDINE,441300,J05AF06;J05AF05,abacavir and lamivudine
+Abacavir Sulfate,441384,J05AF06,abacavir sulfate
+"ABACAVIR, LAMIVUDINE AND ZIDOVUDINE",441300,J05AF06;J05AF05;J05AF01,"abacavir, lamivudine and zidovudine"
+ABILIFY,60795,N05AX12,abilify
+ABRILADA,,L04AB04,abrilada
+Abstral,13810,N02AB03,abstral
+Acarbose,9811704,A10BF01,acarbose
+ACCOLATE,5717,R03DC01,accolate
+Accupril,54891,C09AA06,accupril
+ACCUTANE,5282379,D10BA01;D10AD04,accutane
+Acebutolol Hydrochloride,441307,C07AB04,acebutolol hydrochloride
+Aceon,441313,C09AA04,aceon
+Acetaminophen,1983,N02BE01;R05DA04,acetaminophen
+"Acetaminophen, Caffeine, Dihydrocodeine Bitartrate",1983,N02BE01;N06BC01;D11AX26,"acetaminophen, caffeine, dihydrocodeine bitartrate"
+Acetylsalicylic acid,2244,N02BA01;A01AD05;B01AC06,acetylsalicylic acid
+Aciphex,14720269,A02BC04,aciphex
+Acitretin,5284513,D05BB02,acitretin
+ACTEMRA,,L04AC07,actemra
+Activella,6230,G03FA01;G03DC02;G03AC01,activella
+Actoplus Met,9850722,A10BD07,actoplus met
+Actos,4829,A10BG03,actos
+Aczone,2955,J04BA02;D10AX05,aczone
+Adalat CC,4485,C08CA05,adalat cc
+Adalimumab,,L04AB04,adalimumab
+ADDYI,6918248,G02CX02,addyi
+Ademetionine,34755,A16AA02,ademetionine
+Adempas,11304743,C02KX05,adempas
+ADRENALIN (EPINEPHRINE),5816,C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,adrenalin (epinephrine)
+ADVAIR,9811567,R03AK06,advair
+ADVAIR DISKUS,,R03AK06,advair diskus
+ADVAIR HFA,56841124,R03AK06,advair hfa
+Advicor,151176,,advicor
+Adzenys XR-ODT,3007,N06BA01,adzenys xr-odt
+AFREZZA,118984375,A10AB01;A10AC01;A10AD01;A10AF01;A10AE01,afrezza
+Aggrenox,137329,B01AC30,aggrenox
+AKYNZEO,78759283,,akynzeo
+Albuterol Sulate,2083,R03AC02,albuterol sulate
+Albuterol Sulfate Inhalation,,R03AC02,albuterol sulfate inhalation
+Aldactone,5833,C03DA01,aldactone
+Aldesleukin,,L03AC01,aldesleukin
+ALFENTA,64761,N01AH03,alfenta
+Alfuzosin,2092,G04CA01,alfuzosin
+Alfuzosin Hydrochloride,71764,G04CA01,alfuzosin hydrochloride
+Aliskiren,5493444,C09XA02,aliskiren
+Alkindi,5754,H02AB09;D07AA02;D07XA01;S01BA02;S02BA01;S01CB03;A01AC03;C05AA01;A07EA02,alkindi
+Allegra D-12 Hour,9831873,,allegra d-12 hour
+Allopurinol,135401907,M04AA01,allopurinol
+Almotriptan,123606,N02CC05,almotriptan
+Almotriptan Malate,123607,,almotriptan malate
+alogliptin and metformin hydrochloride,11450633,A10BH04,alogliptin and metformin hydrochloride
+Aloprim,23662349,M04AA01,aloprim
+ALOXI,6918303,A04AA05,aloxi
+Alprazolam,2118,N05BA12,alprazolam
+ALTACE,5362129,C09AA05,altace
+Alteplase,,B01AD02,alteplase
+Aluminium,5359268,,aluminium
+Aluminum hydroxide,10176082,A02AB01,aluminum hydroxide
+Alvesco,6918155,R03BA08;R01AD13,alvesco
+ALYFTREK,46199646,,alyftrek
+ALYMSYS,,L01XC07,alymsys
+Ambien,5732,N05CF02,ambien
+Ambien CR,441338,N05CF02,ambien cr
+AMICAR,564,B02AA01,amicar
+Amiloride,16231,C03DB01,amiloride
+Amiloride Hydrochloride and Hydrochlorothiazide,68540,C03AA03;C09DX03,amiloride hydrochloride and hydrochlorothiazide
+Aminocaproic acid,564,B02AA01,aminocaproic acid
+Aminohippuric acid,2148,V04CH30,aminohippuric acid
+Aminophylline,9433,R03DA05,aminophylline
+Amiodarone,2157,C01BD01,amiodarone
+Amiodarone Hydrochloride,441325,C01BD01,amiodarone hydrochloride
+Amitriptyline,2160,N06AA09,amitriptyline
+AMJEVITA,,L04AB04,amjevita
+Amlobenz,9876522,C08CA01,amlobenz
+Amlodipine,2162,C08CA01;C10AA05;C09CA08;C09CA03,amlodipine
+Amlodipine Besylate,60496,C08CA01;C09CA08,amlodipine besylate
+"Amlodipine, Valsartan and Hydrochlorothiazide",2162,C08CA01;C09CA03;C03AA03;C09DX03,"amlodipine, valsartan and hydrochlorothiazide"
+Amnesteem,5282379,D10BA01;D10AD04,amnesteem
+Amoxicillan and clavulanate potassium,33613,J01CA04,amoxicillan and clavulanate potassium
+Amphetamine,3007,N06BA01,amphetamine
+Amphetamine Extended-Release,3007,N06BA01,amphetamine extended-release
+AMPHOTEC,5280965,G01AA03;J02AA01;A07AA07;A01AB04,amphotec
+Ampicillin,6249,J01CA01;S01AA19;J01CG01,ampicillin
+Amprenavir,65016,J05AE05,amprenavir
+Anagrelide,135409400,L01XX35,anagrelide
+Anagrelide Hydrochloride,135413494,L01XX35,anagrelide hydrochloride
+Anastrozole,2187,L02BG03,anastrozole
+AndroGel,6013,G03BA03,androgel
+Angeliq,9874151,,angeliq
+Angiotensin II,172198,C01CX09,angiotensin ii
+Antabuse,3117,N07BB01;P03AA04,antabuse
+Antara,3339,C10AB05,antara
+Antipyrine,2206,N02BB01;S02DA03,antipyrine
+Antithrombin Alfa,,B02BD02,antithrombin alfa
+APADAZ,118988662,,apadaz
+Apixaban,10182969,B01AF02,apixaban
+APLENZIN,11984562,N06AX12,aplenzin
+Aprepitant,135413536,A04AD12,aprepitant
+Apri,62957,G03AA09,apri
+Aptivus,54682461,J05AE09,aptivus
+Arazlo,5381,D05AX05,arazlo
+ARBLI,11751549,,arbli
+Arformoterol Tartrate,9827062,,arformoterol tartrate
+Argatroban,92722,B01AE03,argatroban
+ARIMIDEX,2187,L02BG03,arimidex
+Aripiprazole,60795,N05AX12,aripiprazole
+ARISTADA,49831411,N05AX12,aristada
+Armodafinil,9690109,N06BA13,armodafinil
+Aromasin,60198,L02BG06,aromasin
+Artemether,68911,P01BE02,artemether
+ARTHROTEC,3032,M01AB55,arthrotec
+Articadent,32170,N01BB58;N01BB08,articadent
+Articaine Hydrochloride and Epinephrine,32169,C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,articaine hydrochloride and epinephrine
+Ascomp with Codeine,5284371,R05DA04,ascomp with codeine
+Ascorbic acid,54670067,S01XA15;G01AD03;A11GA01,ascorbic acid
+ASMANEX HFA,441336,R03BA07,asmanex hfa
+Aspirin and Dipyridamole,2244,N02BA01;A01AD05;B01AC06;B01AC07,aspirin and dipyridamole
+ASTAGRAF XL,445643,L04AD02;D11AH01;D11AX14,astagraf xl
+ATACAND,2540,C09CA06,atacand
+ATACAND HCT,9811533,C09DA06,atacand hct
+Atazanavir,148192,J05AE08,atazanavir
+Atazanavir Sulfate,158550,J05AE08,atazanavir sulfate
+Atenolol,2249,C07AB03,atenolol
+Atomoxetine,54841,N06BA09,atomoxetine
+Atomoxetine Hydrochloride,54840,N06BA09,atomoxetine hydrochloride
+Atorvastatin,60823,C10AA05,atorvastatin
+Atorvastatin calcium,60822,C10AA05,atorvastatin calcium
+Atovaquone,74989,P01AX06,atovaquone
+Atropine,174174,A03BA01;A03BA03,atropine
+Augmentin,23665637,J01CR02,augmentin
+Aurovela 24 Fe,,G03AA07,aurovela 24 fe
+Auryxia,61300,V03AE08,auryxia
+Avalide,9831761,C09DA04,avalide
+Avanafil,9869929,G04BE10,avanafil
+AVANDAMET,77999,A10BG02,avandamet
+Avapro,3749,C09CA04,avapro
+Avastin,,L01XC07,avastin
+Avelox,152946,J01MA14;S01AE07,avelox
+Aviane,24706,G03AA07,aviane
+Avodart,6918296,G04CB02,avodart
+AVSOLA,,L04AB02,avsola
+Axert,123607,N02CC03,axert
+AXIRON,6013,G03BA03,axiron
+Azelastine Hydrochloride,54360,"R01AD08, S01GX08",azelastine hydrochloride
+Azilect,3052775,N04BD02,azilect
+Azithromycin,447043,J01FA10;S01AA26,azithromycin
+Azithromycin Dihydrate,3033819,J01FA10,azithromycin dihydrate
+Azithromycin monohydrate,9897015,J01FA10,azithromycin monohydrate
+AZMIRO,441404,,azmiro
+Baclofen,2284,M03BX01,baclofen
+Balcoltra,131964007,,balcoltra
+BALVERSA,67462786,L01EN01,balversa
+Baqsimi,16132283,H04AA01,baqsimi
+BEIZRAY,148124,L01CD02,beizray
+Belatacept,,L04AA30,belatacept
+BELBUCA,3033050,N07BC01,belbuca
+Benazepril Hydrochloride,5362123,C09AA08,benazepril hydrochloride
+Benicar,130881,C09CA08,benicar
+Benzhydrocodone and Acetaminophen,49836084,N02BE01,benzhydrocodone and acetaminophen
+Benzphetamine Hydrochloride,11558159,,benzphetamine hydrochloride
+BETAPACE,66245,C07AA07,betapace
+Betimol,33624,S01ED01;C07AA06,betimol
+Betrixaban,10275777,B01AF04,betrixaban
+Bevacizumab,,L01XC07,bevacizumab
+BEVESPI AEROSPHERE,44543415,,bevespi aerosphere
+Beyaz,135616809,G03AA12,beyaz
+Biaxin,84029,J01FA09,biaxin
+Biltricide,4891,P02BA01,biltricide
+"Bismuth subcitrate potassium, Metronidazole, Tetracycline hydrochloride",91667825,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,"bismuth subcitrate potassium, metronidazole, tetracycline hydrochloride"
+Bismuth Subsalicylate/Metronidazole/Tetracycline Hydrochloride,53629521,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,bismuth subsalicylate/metronidazole/tetracycline hydrochloride
+Bisoprolol Fumarate,5281064,C07AB07,bisoprolol fumarate
+Bivalirudin,16129704,B01AE06,bivalirudin
+Bleomycin,5360373,L01DC01,bleomycin
+Blujepa,25101874,J01XX13,blujepa
+Boceprevir,10324367,J05AP03,boceprevir
+Bosentan,104865,C02KX01,bosentan
+Brevibloc,104769,,brevibloc
+BRILINTA,9871419,B01AC24,brilinta
+Brimonidine,2435,S01EA05;S01GA07;D11AX21,brimonidine
+Brimonidine Tartrate and Timolol Maleate,54405,D11AX21,brimonidine tartrate and timolol maleate
+"Brimonidine Tartrate ophthalmic solution, 0.15%",,S01EA03,"brimonidine tartrate ophthalmic solution, 0.15%"
+Brimonidine Tartrate/Timolol Maleate,54405,D11AX21,brimonidine tartrate/timolol maleate
+BRISDELLE,9845306,N06AB05,brisdelle
+BRIXADI,644073,N07BC01;N02AE01,brixadi
+BROVANA,9827062,,brovana
+Budesonide,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,budesonide
+Bumetanide,2471,C03CA02,bumetanide
+Buprenorphine,644073,N07BC01;N02AE01;V03AB15;N02AA55;A06AH04,buprenorphine
+Buprenorphine HCl,3033050,N07BC01;V03AB15,buprenorphine hcl
+buprenorphine transdermal system,644073,N07BC01;N02AE01,buprenorphine transdermal system
+Bupropion,444,N06AX12,bupropion
+Bupropion Hydrochloride,62884,N06AX12,bupropion hydrochloride
+Buspirone,2477,N05BE01,buspirone
+Buspirone HCl,36431,N05BE01,buspirone hcl
+Busulfan,2478,L01AB01,busulfan
+"Butalbital, Acetaminophen, Caffeine and Codeine Phosphate",2481,N02BA01;A01AD05;B01AC06;N06BC01;D11AX26,"butalbital, acetaminophen, caffeine and codeine phosphate"
+Butorphanol,5361092,N02AF01,butorphanol
+Butrans,644073,N07BC01;N02AE01,butrans
+BYETTA,45588096,A10BJ01,byetta
+BYNFEZIA Pen,155804637,H01CB02,bynfezia pen
+Bystolic,24866733,C07AB12,bystolic
+Cablivi,,B06AC02,cablivi
+CABOMETYX,25102846,L01EX07,cabometyx
+Caduet,2162,C08CA01,caduet
+Calcitriol,5280453,A11CC04;D05AX03,calcitriol
+Calcium,5460341,A12AA20,calcium
+Calcium acetate,6116,V03AE07,calcium acetate
+Caldolor,3672,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01,caldolor
+Cambia,23667642,M01AB05,cambia
+Camptosar,60837,L01CE02,camptosar
+Camrese,5991,G03AA07;G03CA01;L02AA03,camrese
+Candesartan,2541,C09CA06,candesartan
+Candesartan cilexetil,2540,C09CA06,candesartan cilexetil
+candesartan cilexetil and hydrochlorothiazide,2540,C03AA03;C09DX03,candesartan cilexetil and hydrochlorothiazide
+Capecitabine,60953,L01BC06,capecitabine
+Capecitabine 150mg,60953,L01BC06,capecitabine 150mg
+Capecitabine 500mg,60953,L01BC06,capecitabine 500mg
+Capmatinib,25145656,L01EX17,capmatinib
+CAPRELSA,3081361,L01EX04,caprelsa
+Capsinac,5018304,,capsinac
+Captopril,44093,C09AA01,captopril
+CAPTOPRIL AND HYDROCHLOROTHIAZIDE,44093,C09AA01;C03AA03;C09DX03,captopril and hydrochlorothiazide
+Carbamazepine,2554,N03AF01,carbamazepine
+Carbonate ion,19660,,carbonate ion
+Carboplatin,10339178,L01XA02,carboplatin
+Cardene,41114,,cardene
+Cardura,62978,C02CA04,cardura
+Carisoprodol,2576,M03BA02;N02BA01;A01AD05;B01AC06,carisoprodol
+CaroSpir,5833,C03DA01,carospir
+Carvedilol,2585,C07AG02,carvedilol
+Carvedilol Phosphate,11954344,C07AG02,carvedilol phosphate
+Caziant,62957,,caziant
+Cefaclor,51039,J01DC04,cefaclor
+Cefaloridine,5773,J01DB02,cefaloridine
+Cefalotin,6024,J01DB03,cefalotin
+Cefazolin,33255,J01DB04,cefazolin
+Cefepime,5479537,J01DE01,cefepime
+CEFEPIME HYDROCHLORIDE AND DEXTROSE,9571075,V06DC01;B05CX01;V04CA02,cefepime hydrochloride and dextrose
+Cefixime,5362065,J01DD08,cefixime
+Cefotaxime,5742673,J01DD01,cefotaxime
+Cefpodoxime Proxetil,6526396,J01DD13,cefpodoxime proxetil
+Cefuroxime axetil,6321416,J01DC02,cefuroxime axetil
+Celecoxib,2662,L01XX33;M01AH01,celecoxib
+CELESTONE SOLUSPAN,56840962,H02AB01,celestone soluspan
+CellCept,5281078,L04AA06,cellcept
+Cenestin,23676225,,cenestin
+Cephalexin,27447,J01DB01,cephalexin
+Certolizumab pegol,,L04AB05,certolizumab pegol
+Cesamet,5284592,A04AD11,cesamet
+Chenodal,10133,A05AA01,chenodal
+Chenodeoxycholic acid,10133,A05AA01,chenodeoxycholic acid
+Chloral hydrate,2707,N05CC01,chloral hydrate
+Chlordiazepoxide Hydrochloride,9916,N05BA02,chlordiazepoxide hydrochloride
+Cholestyramine,,C10AC01,cholestyramine
+Cialis,110635,G04BE08,cialis
+Cilostazol,2754,B01AC23,cilostazol
+Cimetidine,2756,A02BA01,cimetidine
+Cimetidine Hydrochloride,50963,A02BA01,cimetidine hydrochloride
+Cimetidine in Sodium Chloride,2756,A02BA01,cimetidine in sodium chloride
+Cimzia,,L04AB04,cimzia
+CINVANTI,135413536,A04AD12,cinvanti
+Cipro,2764,S01AE03;J01MA02;S02AA15;S03AA07,cipro
+Ciprofloxacin HCL,62998,J01MA02,ciprofloxacin hcl
+Ciprofloxacin in Dextrose,2764,J01MA02,ciprofloxacin in dextrose
+Cisplatin,5460033,L01XA01,cisplatin
+Citalopram,2771,N06AB04,citalopram
+Citalopram Hydrobromide,77995,N06AB04,citalopram hydrobromide
+Citanest Forte DENTAL,56843904,,citanest forte dental
+Citanest Plain,92163,,citanest plain
+Cladribine,20279,L04AA40;L01BB04,cladribine
+Claravis,5282379,D10BA01;D10AD04,claravis
+Clarithromycin,84029,J01FA09,clarithromycin
+Climara,5757,G03CA03,climara
+Climara Pro,9873129,,climara pro
+Clobazam,2789,N05BA09,clobazam
+Clofenax,5018304,,clofenax
+Clonazepam,2802,N03AE01,clonazepam
+Clonidine,2803,C02AC01;N02CX02;S01EA04,clonidine
+Clonidine Hydrochloride,20179,C02AC01,clonidine hydrochloride
+Clopidogrel,115366,B01AC04;B01AC03,clopidogrel
+Clorazepate Dipotassium,167305,,clorazepate dipotassium
+Coagulation factor VIIa Recombinant Human,,B02BD08,coagulation factor viia recombinant human
+COARTEM,165411903,P01BF01,coartem
+Cobicistat,25151504,V03AX03;J05AR14,cobicistat
+cocaine hydrochloride nasal,656832,,cocaine hydrochloride nasal
+Codeine,5284371,R05DA04,codeine
+Codeine Sulfate,21155870,R05DA04,codeine sulfate
+Colchicine,6167,M04AC01,colchicine
+Colesevelam,,C10AC03,colesevelam
+Colesevelam HCL,,C10AX06,colesevelam hcl
+Colestid,3084661,C10AC02,colestid
+Colestipol,,C10AC02,colestipol
+Colestipol Hydrochloride,3084661,C10AC02,colestipol hydrochloride
+Colistimethate,,J01XB01,colistimethate
+COLISTIMETHATE SODIUM,44585614,J01XB01,colistimethate sodium
+COMBIGAN,11387895,S01EA51,combigan
+CombiPatch (estradiol/norethindrone acetate transdermal system),3045253,,combipatch (estradiol/norethindrone acetate transdermal system)
+Combogesic,11581230,,combogesic
+Conjugated estrogens,45357473,G03CA57,conjugated estrogens
+Conjupri,69165622,,conjupri
+ConZip,63013,,conzip
+Coreg,2585,C07AG02,coreg
+Coreg CR,11954344,C07AG02,coreg cr
+Corticotropin,16132265,H01AA01,corticotropin
+Cortifoam,5744,A07EA02,cortifoam
+COSELA,124081865,,cosela
+Cosopt,6918132,S01ED51,cosopt
+COUMADIN,54678486,B01AA03,coumadin
+Coumarin,323,,coumarin
+Coxanto,4614,M01AE12,coxanto
+Cozaar,11751549,C09CA01,cozaar
+Creatinine,588,,creatinine
+CRESTOR,5282455,C10AA07,crestor
+CRIXIVAN,5362440,J05AE02,crixivan
+Cryselle,24706,G03AA07,cryselle
+CTEXLI,10133,A05AA01,ctexli
+CUBICIN RF,21585658,J01XX09,cubicin rf
+Cyclophosphamide,2907,L01AA01,cyclophosphamide
+Cyclosporine,5284373,S01XA18;L04AD01,cyclosporine
+Cyltezo,,L04AB04,cyltezo
+Cymbalta,60834,N06AX21,cymbalta
+Cytotec,5282381,A02BB01;G02AD06,cytotec
+Dabigatran,216210,B01AE07,dabigatran
+Dabigatran etexilate,135565674,B01AE07,dabigatran etexilate
+Dalbavancin,16134627,J01XA04,dalbavancin
+Daliresp,449193,R03DX07;R03DX08;D05AX06,daliresp
+Danazol,28417,G03XA01,danazol
+Dantrium,6604100,M03GA01,dantrium
+Dantrolene,6914273,M03CA01,dantrolene
+dapagliflozin and metformin hydrochloride,9887712,A10BK01,dapagliflozin and metformin hydrochloride
+Dapsone,2955,J04BA02;D10AX05,dapsone
+Daptomycin,21585658,J01XX09,daptomycin
+Darifenacin,444030,G04BD10,darifenacin
+Darolutamide,67171867,L02BB06,darolutamide
+Darunavir,213039,J05AE10,darunavir
+Davimet with Iron,23925,,davimet with iron
+Daypro,4614,M01AE12,daypro
+Defactinib,25117126,,defactinib
+Deferasirox,214348,V03AC03,deferasirox
+Deflazacort,189821,H02AB13,deflazacort
+Deltasone,5865,A07EA03;H02AB07,deltasone
+Demadex,41781,C03CA04,demadex
+DEMEROL,4058,N02AB02,demerol
+Depakote,23663956,N03AG01,depakote
+Depo-Estradiol,9403,,depo-estradiol
+Depo-Medrol,5877,H02AB04,depo-medrol
+Depo-Provera,6279,G03DA02;G03AC06,depo-provera
+Desogestrel and Ethinyl Estradiol,40973,G03AC09;G03AA07;G03CA01;L02AA03,desogestrel and ethinyl estradiol
+Desvenlafaxine,125017,N06AX23,desvenlafaxine
+Desvenlafaxine Succinate,6918664,,desvenlafaxine succinate
+Detrol,443878,G04BD07,detrol
+Dexamethasone,5743,S01BA01;H02AB02;R01AD03;A01AC02;S03BA01;D07AB19;D10AA03;C05AA09;S02BA06;S01CB01;D07XB05;L01AA01,dexamethasone
+Dexilant,9578005,A02BC06,dexilant
+Dexlansoprazole,9578005,A02BC06,dexlansoprazole
+Dexmedetomidine,5311068,N05CM18,dexmedetomidine
+DEXMEDETOMIDINE HYDROCHLORIDE IN 0.9% SODIUM CHLORIDE,,N05CM18,dexmedetomidine hydrochloride in 0.9% sodium chloride
+Dextran,,B05AA02,dextran
+Dextroamphetamine,5826,N06BA01;N06BA02,dextroamphetamine
+Dextroamphetamine Saccharate and Amphetamine Aspartate and Dextroamphetamine Sulfate and Amphetamine Sulfate,44148177,N06BA01;N06BA02,dextroamphetamine saccharate and amphetamine aspartate and dextroamphetamine sulfate and amphetamine sulfate
+Dextroamphetamine Sulfate,5825,N06BA01,dextroamphetamine sulfate
+Dextromethorphan,5360696,R05DA09,dextromethorphan
+Dextromethorphan hydrobromide and quinidine sulfate,5464025,,dextromethorphan hydrobromide and quinidine sulfate
+Dextropropoxyphene,10100,N02AC04,dextropropoxyphene
+Dextrose and Sodium Chloride,5793,V06DC01;B05CX01;V04CA02;S01XA03;A12CA01;B05CB01;B05XA03,dextrose and sodium chloride
+Diatrizoate,2140,V08AA01,diatrizoate
+Diazepam,3016,N05BA01,diazepam
+Diazoxide,3019,V03AH01;C02DA01,diazoxide
+DICLOENAC SODIUM and MISOPROSTOL,5282381,A02BB01;G02AD06,dicloenac sodium and misoprostol
+Diclofenac,3033,M01AB05;D11AX18;M02AA15;S01BC03,diclofenac
+Diclofenac Epolamine,114753,M01AB05,diclofenac epolamine
+Diclofenac Potassium,23667642,M01AB05,diclofenac potassium
+Diclofenac Sodium,5018304,M01AB05,diclofenac sodium
+Diclofenac sodium and Misoprostol,5018304,A02BB01;G02AD06,diclofenac sodium and misoprostol
+Diclofenac Sodium Delayed Release,5018304,M01AB05,diclofenac sodium delayed release
+Diclofenac Sodium Misoprostol,23690066,A02BB01;G02AD06,diclofenac sodium misoprostol
+Diclofenac Sodium/Misoprostol,23690066,A02BB01;G02AD06,diclofenac sodium/misoprostol
+Diclogen,5018304,M01AB05,diclogen
+Dicoumarol,54676038,B01AA01,dicoumarol
+Didanosine,135398739,J05AF02,didanosine
+Diflunisal,3059,N02BA11,diflunisal
+Digox,2724385,C01AA05,digox
+Dilantin,1775,N03AB02,dilantin
+Dilaudid,5284570,N02AA03,dilaudid
+Diltiazem,39186,C05AE03;C08DB01,diltiazem
+Diltiazem Hydrochloride,62920,C08DB01,diltiazem hydrochloride
+DiMentho,5018304,,dimentho
+Dipentum,135413505,A07EC03,dipentum
+Diprivan,4943,N01AX10,diprivan
+Dipyridamole,3108,B01AC07,dipyridamole
+DISKETS,14184,,diskets
+Disopyramide,3114,C01BA03,disopyramide
+Disulfiram,3117,N07BB01;P03AA04,disulfiram
+Divalproex Sodium,23663956,N03AG01,divalproex sodium
+Divigel,5757,G03CA03,divigel
+Docetaxel,148124,L01CD02,docetaxel
+Dofetilide,71329,C01BD04,dofetilide
+DOJOLVI,69286,A16AX17,dojolvi
+Dolobid,3059,N02BA11,dolobid
+Dolutegravir,54726191,J05AX12;J05AJ03,dolutegravir
+DORYX MPC,54686183,J01AA02,doryx mpc
+Dorzolamide,5284549,S01EC03,dorzolamide
+Dorzolamide and Timolol,5284549,S01EC03;S01ED01;C07AA06,dorzolamide and timolol
+Dorzolamide Hydrochloride and Timolol Maleate,6918132,S01ED51,dorzolamide hydrochloride and timolol maleate
+DOTTI,5757,G03CA03,dotti
+Doxazosin,3157,C02CA04,doxazosin
+Doxazosin Mesylate,62978,C02CA04;G04CA55,doxazosin mesylate
+Doxepin,3158,N06AA12;D04AX01,doxepin
+Doxepin Hydrochloride,6419921,N06AA12,doxepin hydrochloride
+Doxycyclate Hyclate,,J01AA02,doxycyclate hyclate
+Doxycycline,54671203,J01AA02,doxycycline
+Doxycycline Hyclate,54686183,J01AA02,doxycycline hyclate
+DRIZALMA SPRINKLE,60834,N06AX21,drizalma sprinkle
+Droperidol,3168,N05AD08,droperidol
+Drospirenone,68873,G03FA17;G03AC10;G03AA07;G03CA01;L02AA03,drospirenone
+Drostanolone propionate,224004,,drostanolone propionate
+Drotrecogin alfa,,B01AX06,drotrecogin alfa
+Droxidopa,92974,C01CA27,droxidopa
+Dsuvia,65494,,dsuvia
+Duavee,85364158,G03XC03,duavee
+Duetact,11787804,,duetact
+Dulera,118987285,,dulera
+Duloxetine,60835,N06AX21,duloxetine
+Duloxicaine,60834,N06AX21,duloxicaine
+Duramorph,6321225,N02AA01,duramorph
+DURLAZA,2244,N02BA01;A01AD05;B01AC06,durlaza
+Dutasteride,6918296,G04CB02,dutasteride
+DUVYZAT,9804992,M09AX14,duvyzat
+Dyanavel XR,3007,N06BA01,dyanavel xr
+DYMISTA,9897697,R01AD63,dymista
+Dyural,3776,D08AX05,dyural
+E.E.S,443953,J01FA01,e.e.s
+EC-NAPROXEN,156391,M01AE02;G02CC02;M02AA12,ec-naproxen
+Econazole Nitrate,68589,,econazole nitrate
+Edarbyclor,25210270,,edarbyclor
+Edluar,441338,N05CF02,edluar
+Edoxaban,10280735,B01AF03,edoxaban
+Efavirenz,64139,J05AG03,efavirenz
+Effexor,62923,N06AX16,effexor
+ELESTRIN,5757,G03CA03,elestrin
+ELIDEL,6509979,D11AH02,elidel
+Elinest,24706,G03AA07,elinest
+Eliphos,6116,V03AE07,eliphos
+ELIQUIS,10182969,B01AF02,eliquis
+ELIXOPHYLLIN,2153,R03DA04,elixophyllin
+Elmiron,92043424,M04AX01,elmiron
+Elvitegravir,5277135,J05AX11;J05AJ02,elvitegravir
+ELYXYB,2662,L01XX33;M01AH01,elyxyb
+ELYXYB - celecoxib,,M01AH01,elyxyb - celecoxib
+EMEND,135413536,A04AD12,emend
+Emicizumab,,B02BD07,emicizumab
+Emzahh,6230,G03FA01;G03DC02;G03AC01,emzahh
+Enalapril,5388962,C09AA02,enalapril
+Enalapril Maleate,5388961,C09AA02,enalapril maleate
+Enalapril Maleate and Hydrochlorothiazide,5388961,C09AA02;C03AA03;C09DX03,enalapril maleate and hydrochlorothiazide
+Enalaprilat,5462501,C09BA02;C09BB06;C09BB02;C09AA02,enalaprilat
+Enasidenib,89683805,L01XM01,enasidenib
+ENBREL,,L04AB01,enbrel
+Enoxaparin,,B01AB05,enoxaparin
+Enoxaparin Sodium,,B01AB05,enoxaparin sodium
+Enoxiluv Kit,3776,D08AX05,enoxiluv kit
+Ensartinib,56960363,,ensartinib
+ENTOCORT,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,entocort
+Envarsus,445643,L04AD02;D11AH01;D11AX14,envarsus
+Epclusa,91885554,J05AP55,epclusa
+Epclusa Access,91885554,J05AP55,epclusa access
+Ephedrine,9294,C01CA26;R01AA03;R03CA02;R01AB05;S01FB02,ephedrine
+Epinephrine,5816,C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,epinephrine
+Epinephrine 0.15 Pediatrics,5816,,epinephrine 0.15 pediatrics
+Epinephrine 0.3 Adults,5816,C01CA24,epinephrine 0.3 adults
+Epinephrine Pediatrics,5816,C01CA24,epinephrine pediatrics
+EpinephrineSnap-EMS,5816,,epinephrinesnap-ems
+Eplerenone,443872,C03DA04,eplerenone
+Epoprostenol,5282411,B01AC09,epoprostenol
+Eptifibatide,448812,B01AC16,eptifibatide
+EPZICOM,469584,J05AR02,epzicom
+Ergomar,8223,N02CA02,ergomar
+ergotamine tartrate and caffeine,9787,N06BC01;D11AX26,ergotamine tartrate and caffeine
+Erlotinib,176870,L01EB02;L01XE03,erlotinib
+Erlotinib Hydrochloride,176871,L01EB02,erlotinib hydrochloride
+ERRIN,6230,G03FA01;G03DC02;G03AC01,errin
+Ertugliflozin,44814423,A10BK04,ertugliflozin
+Ery-Ped,443953,,ery-ped
+ERY-TAB,12560,D10AF02;J01FA01;S01AA17;J01FA09,ery-tab
+Erythrocin Stearate,12559,J01FA01,erythrocin stearate
+Erythromycin,12560,D10AF02;J01FA01;S01AA17;J01FA09,erythromycin
+Erythromycin Ethylsuccinate,443953,J01FA01,erythromycin ethylsuccinate
+ERYTHROMYCIN ETHYLSUCCINATE,443953,J01FA01;D10AF02;S01AA17,erythromycin ethylsuccinate
+Erythromycin Lactobionate,71469,J01FA01,erythromycin lactobionate
+Escitalopram,146570,N06AB10,escitalopram
+Escitalopram Oral Solution,146570,N06AB10,escitalopram oral solution
+Escitalopram Oxalate,146571,N06AB10,escitalopram oxalate
+Esmolol Hydrochloride,104769,,esmolol hydrochloride
+esmolol hydrochloride in sodium chloride,104769,,esmolol hydrochloride in sodium chloride
+Esmolol Hydrochloride in Water,104769,,esmolol hydrochloride in water
+Esomeprazole,9568614,A02BC05,esomeprazole
+Esomeprazole Magnesium,9568613,A02BC05,esomeprazole magnesium
+Esomeprazole sodium,23674541,A02BC05,esomeprazole sodium
+ESOMEPRAZOLE STRONTIUM,16048656,,esomeprazole strontium
+Estarylla,9571023,,estarylla
+Estazolam,3261,N05CD04,estazolam
+Esterified Estrogens and Methyltestosterone,6010,G03EK01;G03BA02,esterified estrogens and methyltestosterone
+Estradiol,5757,G03CA03,estradiol
+Estradiol / Norethindrone Acetate,5757,G03CA03,estradiol / norethindrone acetate
+ESTRADIOL AND NORETHINDRONE ACETATE,5757,G03CA03,estradiol and norethindrone acetate
+Estradiol and Progesterone,5757,G03CA03;G03DA04,estradiol and progesterone
+Estradiol Gel,5757,G03CA03,estradiol gel
+Estradiol Transdermal System,5757,G03CA03,estradiol transdermal system
+Estradiol Vaginal,5757,G03CA03,estradiol vaginal
+ESTRADIOL VAGINAL INSERTS,5757,G03CA03,estradiol vaginal inserts
+Estradiol valerate,13791,G03CA03,estradiol valerate
+Estradiol Valerate and Estradiol Valerate/Dienogest,13791,G03DB08,estradiol valerate and estradiol valerate/dienogest
+Estring,5757,G03CA03,estring
+Estriol,5756,G03CA04;G03CC06,estriol
+EstroGel,5757,G03CA03,estrogel
+"estrogens, conjugated",23676225,,"estrogens, conjugated"
+Estrone,5870,G03CA07;G03CC04,estrone
+Estropipate,5284555,,estropipate
+Ethanol,702,D08AX08;V03AB16;V03AZ01,ethanol
+Ethinylestradiol,5991,G03AA07;G03CA01;L02AA03,ethinylestradiol
+Etodolac,3308,M01AB08,etodolac
+Etonogestrel and Ethinyl Estradiol,6917715,G03AC08;G03AA07;G03CA01;L02AA03,etonogestrel and ethinyl estradiol
+Etonogestrel/Ethinyl Estradiol,6917715,G03AC08;G03AA07;G03CA01;L02AA03,etonogestrel/ethinyl estradiol
+Etoposide,36462,L01CB01,etoposide
+Etravirine,193962,J05AG04,etravirine
+Etyqa,3045253,,etyqa
+Eulexin,3397,L02BB01,eulexin
+Evamist,5757,G03CA03,evamist
+Evekeo,6055,N06BA01,evekeo
+Everolimus,6442177,L01XE10;L01EG02;L04AH02,everolimus
+Evista,54900,G03XC01,evista
+EVOTAZ,86583336,J05AR15,evotaz
+Exelon,77991,N06DA03,exelon
+Exemestane,60198,L02BG06,exemestane
+Exenatide,45588096,A10BJ01,exenatide
+Extended Phenytoin Sodium,657302,N03AB02,extended phenytoin sodium
+Exubera,118984375,A10AB01;A10AC01;A10AD01;A10AF01;A10AE01,exubera
+Ezetimibe,150311,C10AX09,ezetimibe
+Ezetimibe and Simvastatin,150311,C10AX09;C10AA01,ezetimibe and simvastatin
+Falessa,135398658,B03BB01;V04CX02,falessa
+Famotidine,5702160,A02BA03,famotidine
+Fanapt,71360,N05AX14,fanapt
+Fareston,3005572,L02BA02,fareston
+Febuxostat,134018,M04AA03,febuxostat
+Felbamate,3331,N03AX10,felbamate
+Felodipine,3333,C08CA02,felodipine
+FELODIPINEEXTENDED-RELEASE TABLETS,3333,C08CA02,felodipineextended-release tablets
+Felopdipine,3333,C08CA02,felopdipine
+FEMCON Fe,62925,G03AA05,femcon fe
+femhrt,,G03FA01,femhrt
+Femring,9818306,G03CA03,femring
+Fenofibrate,3339,C10AB05,fenofibrate
+Fenofibric acid,64929,C10AB05,fenofibric acid
+FENOFIBRIC ACID DELAYED-RELEASE,64929,C10AB05,fenofibric acid delayed-release
+Fenoglide,3339,C10AB05,fenoglide
+Fenoprofen Calcium,64747,,fenoprofen calcium
+FENOPRON,64747,,fenopron
+Fentanyl,3345,N02AB03;N01AH01,fentanyl
+Fentanyl Buccal,13810,N02AB03,fentanyl buccal
+FENTANYL CITRATE,13810,N02AB03,fentanyl citrate
+FENTANYL TRANSDERMAL,,N02AB03,fentanyl transdermal
+FENTANYL TRANSDERMAL SYSTEM,3345,N02AB03;N01AH01,fentanyl transdermal system
+Feridex,6432052,,feridex
+Fesoterodine Fumarate,9849808,G04BD11,fesoterodine fumarate
+Fexinidazole,68792,P01CA03,fexinidazole
+Fexofenadine Hydrochloride,63002,R06AX26,fexofenadine hydrochloride
+FEXOFENADINE HYDROCHLORIDE and PSEUDOEPHEDRINE HYDROCHLORIDE,63002,,fexofenadine hydrochloride and pseudoephedrine hydrochloride
+Fiasp,16132418,A10AB05;A10AD05,fiasp
+FIBRICOR,64929,C10AB05,fibricor
+Filgrastim,,L03AA02,filgrastim
+FILSPARI,10257882,C09XX01,filspari
+Fimaporfin,135565128,,fimaporfin
+Fingolimod,107970,L04AA27;L04AE01,fingolimod
+FINGOLIMOD HYDROCHLORIDE,107969,L04AA27,fingolimod hydrochloride
+Fintepla,3337,N03AX26;A08AA02,fintepla
+Fioricet with Codeine,3081207,R05DA04,fioricet with codeine
+Flagyl,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,flagyl
+Flector,114753,M01AB05,flector
+FloLipid,54454,C10AA01,flolipid
+FLOVENT,444036,R03AK06,flovent
+Fluconazole,3365,J02AC01;D01AC15,fluconazole
+Fluconazole in Sodium Chloride,3365,J02AC01,fluconazole in sodium chloride
+Fludarabine,657237,L01BB05,fludarabine
+Fludrocortisone Acetate,225609,H02AA02,fludrocortisone acetate
+Fluoxetine,3386,N06AB03,fluoxetine
+Fluoxetine HCl,62857,N06AB03,fluoxetine hcl
+Fluoxetine Hydrochloride,62857,N06AB03,fluoxetine hydrochloride
+Flurbiprofen,3394,R02AX01;S01BC04;M01AE09;M02AA19,flurbiprofen
+Fluticasone,5311101,D07AC17;R01AD08;R03BA05,fluticasone
+Fluticasone furoate,9854489,R03AK10;R01AD12;R03BA09,fluticasone furoate
+Fluticasone propionate,444036,R03AK06,fluticasone propionate
+Fluticasone Propionate and Salmeterol,444036,R03AK06;R03AC12,fluticasone propionate and salmeterol
+Fluticasone Propionate and Salmeterol HFA,444036,R03AK06,fluticasone propionate and salmeterol hfa
+"Fluticasone Propionate spray, metered",444036,R01AD08,"fluticasone propionate spray, metered"
+Fluvastatin,1548972,C10AA04,fluvastatin
+Fluvastatin Sodium,23679527,C10AA04,fluvastatin sodium
+Fluvoxamine maleate,9560989,N06AB08,fluvoxamine maleate
+FOCINVEZ,135564864,A04AD12,focinvez
+Folic acid,135398658,B03BB01;V04CX02,folic acid
+Follitropin,,G03GA08,follitropin
+Formoterol fumarate,53477580,,formoterol fumarate
+Formoterol Fumarate Inhalation Solution,,R03AC13,formoterol fumarate inhalation solution
+Formoterol Fumarate Inhalation Solution and PARI LC PLUS Nebulizer,53477580,R03AC13,formoterol fumarate inhalation solution and pari lc plus nebulizer
+Fortamet,14219,A10BA02,fortamet
+Fosaprepitant,135413538,A04AD12,fosaprepitant
+FOSAPREPITANT DIMEGLUMINE,135564864,A04AD12,fosaprepitant dimeglumine
+FOSFOMYCIN TROMETHAMINE,10199068,J01XX01,fosfomycin tromethamine
+Fosinopril Sodium,23681451,C09AA09,fosinopril sodium
+FOSINOPRIL SODIUM AND HYDROCHLOROTHIAZIDE,23681451,C03AA03;C09DX03,fosinopril sodium and hydrochlorothiazide
+Fosphenytoin Sodium,56338,,fosphenytoin sodium
+Fosrenol,,V03AE02,fosrenol
+Fostamatinib,11671467,B02BX09,fostamatinib
+Fragmin,,B01AB04,fragmin
+Frindovyx,2907,L01AA01,frindovyx
+FUROSCIX,3440,C03CA01,furoscix
+Furosemide,3440,C03CA01,furosemide
+Gabapentin,3446,N03AX12;N02BF01,gabapentin
+Gabazolpidem-5,441338,,gabazolpidem-5
+Gefitinib,123631,L01XE02;L01EB01,gefitinib
+Gemfibrozil,3463,C10AB04,gemfibrozil
+GENOTROPIN,,H01AC01,genotropin
+Gentamicin Sulfate in Sodium Chloride,9855350,J01GB03,gentamicin sulfate in sodium chloride
+Geodon,656685,N05AE04,geodon
+GIANVI,147740,G03AA12,gianvi
+Gilenya,107969,L04AA27,gilenya
+Gilotrif,15606394,L01XE13,gilotrif
+Gleevec,123596,L01EA01;L01XE01,gleevec
+Glimepiride,3476,A10BB12,glimepiride
+Glimepiride 3 mg,3476,A10BB12,glimepiride 3 mg
+Glipizide,3478,A10BB07,glipizide
+Glipizide and Metformin HCl,3478,A10BB07,glipizide and metformin hcl
+Glipizide and Metformin Hydrochloride,3478,A10BB07,glipizide and metformin hydrochloride
+Glipizide XL,3478,A10BB07,glipizide xl
+Glucagon,16132283,H04AA01,glucagon
+Glucotrol,3478,A10BB07,glucotrol
+Glucotrol XL,3478,A10BB07,glucotrol xl
+GLUCOVANCE,200105,A10BD02,glucovance
+Glumetza,14219,A10BA02,glumetza
+Glyburide,3488,A10BB01,glyburide
+Glyburide and Metformin,3488,A10BB01;A10BA02,glyburide and metformin
+Glyburide and Metformin Hydrochloride,3488,A10BB01,glyburide and metformin hydrochloride
+glyburide-metformin hydrochloride,,A10BD02,glyburide-metformin hydrochloride
+Golimumab,,L04AB06,golimumab
+Gralise,3446,N03AX12;N02BF01,gralise
+Granisetron,5284566,A04AA02,granisetron
+Granisetron Hydrochloride,65264,A04AA02,granisetron hydrochloride
+Granisol,6918003,A04AA02,granisol
+Griseofulvin,441140,D01BA01;D01AA08,griseofulvin
+Guanethidine,3518,S01EX01;C02CC02,guanethidine
+Gvoke HypoPen,16132283,H04AA01,gvoke hypopen
+H-Paxin,3776,D08AX05,h-paxin
+HADLIMA,,L04AB04,hadlima
+Hailey 24 Fe,,G03AA07,hailey 24 fe
+HALOETTE,9960701,,haloette
+Harvoni,72734365,J05AP51,harvoni
+Hemady,5743,S01BA01;H02AB02;R01AD03;A01AC02;S03BA01;D07AB19;D10AA03;C05AA09;S02BA06;S01CB01;D07XB05;L01AA01,hemady
+Hemlibra,,B02BD06,hemlibra
+Heparin,,B01AB01,heparin
+Heparin Sodium,92044406,B01AB01,heparin sodium
+Heparin Sodium and Dextrose,92044406,V06DC01;B05CX01;V04CA02,heparin sodium and dextrose
+Heparin Sodium in Dextrose,92044406,,heparin sodium in dextrose
+HEPARIN SODIUM IN SODIUM CHLORIDE,92044406,B01AB01,heparin sodium in sodium chloride
+Hexaminolevulinate,6433083,V04CX06,hexaminolevulinate
+HULIO,,L04AB04,hulio
+Humalog,16132438,A10AB04;A10AD04;A10AC04,humalog
+Human immunoglobulin G,,J06BA01,human immunoglobulin g
+HUMATROPE,,H01AC01,humatrope
+Hydrochlorothiazide,3639,C03AA03;C09DX03,hydrochlorothiazide
+Hydrocodone,5284569,R05DA03,hydrocodone
+Hydrocodone Bitartrate,23724881,"N02AA08, R05DA03",hydrocodone bitartrate
+Hydrocodone Bitartrate and Acetaminophen,23724881,N02BE01,hydrocodone bitartrate and acetaminophen
+Hydrocodone Bitartrate and Homatropine Methylbromide,23724881,A03BB06,hydrocodone bitartrate and homatropine methylbromide
+Hydrocodone Bitartrate and Ibuprofen,23724881,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01,hydrocodone bitartrate and ibuprofen
+Hydrocodone Polistirex and Chlorpheniramine Polistirex,5284569,R05DA03;R06AB54;R06AB04,hydrocodone polistirex and chlorpheniramine polistirex
+Hydrocortisone,5754,H02AB09;D07AA02;D07XA01;S01BA02;S02BA01;S01CB03;A01AC03;C05AA01;A07EA02,hydrocortisone
+Hydromet,124201429,,hydromet
+Hydromorphone Hydrochloride,5462347,N02AA03,hydromorphone hydrochloride
+HYPAQUE,23672589,V08AA01,hypaque
+Hypertenevide-12.5,6322,,hypertenevide-12.5
+HYRIMOZ,,L04AB04,hyrimoz
+HYZAAR,9940097,C09DA03,hyzaar
+IBUPAK,3672,M01AE01,ibupak
+Ibuprofen,3672,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01,ibuprofen
+Ibuprofen and famotidine,3672,C01EB16;M01AE01;M02AA13;R02AX02;G02CC01;A02BA03,ibuprofen and famotidine
+Iclofenac CP,5018304,,iclofenac cp
+Icosapent,446284,C10AX06,icosapent
+Icosapent ethyl,9831415,,icosapent ethyl
+IDACIO,,L04AB04,idacio
+Iloperidone,71360,N05AX14,iloperidone
+Imatinib,5291,L01EA01;L01XE01,imatinib
+Imatinib mesylate,123596,L01EA01;L01XE01,imatinib mesylate
+Imiglucerase,,A16AB07,imiglucerase
+IMITREX,5358,N02CC01,imitrex
+Imvexxy,5757,G03CA03,imvexxy
+INAPSINE,3168,N05AD08,inapsine
+INDERAL,62882,C07AA05,inderal
+Inderal XL,62882,C07AA05,inderal xl
+Indinavir,5362440,J05AE02,indinavir
+Indocin,3715,M01AB01;C01EB03;S01BC01;M02AA23,indocin
+Indomethacin,3715,M01AB01;C01EB03;S01BC01;M02AA23,indomethacin
+INDOMETHACIN ER,3715,M01AB01;C01EB03;S01BC01;M02AA23,indomethacin er
+INDOMETHACIN EXTENDED-RELEASE,3715,M01AB01;C01EB03;S01BC01;M02AA23,indomethacin extended-release
+INFLECTRA,,L04AB02,inflectra
+Infliximab,,L04AB02,infliximab
+INFUMORPH 200,16051935,N02AA01,infumorph 200
+Infuvite Pediatric,1054,A11HA02,infuvite pediatric
+InnoPran XL,62882,C07AA05,innopran xl
+Inspra,443872,C03DA04,inspra
+Insulin Aspart Protamine and Insulin Aspart,16132418,A10AB05;A10AD05,insulin aspart protamine and insulin aspart
+Insulin human,118984375,A10AB01;A10AC01;A10AD01;A10AF01;A10AE01,insulin human
+Insulin Lispro Protamine and Insulin Lispro Injectable Suspension,16132438,A10AB04;A10AD04;A10AC04,insulin lispro protamine and insulin lispro injectable suspension
+Intelence,193962,J05AG04,intelence
+Interferon alfa,,L03AB01,interferon alfa
+Introvale,24706,G03AA07,introvale
+Invirase,60934,J05AE01,invirase
+INVOKAMET,53386314,A10BD15,invokamet
+Iodine,807,D08AG03,iodine
+Irbesartan,3749,C09CA04,irbesartan
+Irbesartan and Hydrochlorothiazide,3749,C09CA04;C03AA03;C09DX03,irbesartan and hydrochlorothiazide
+IRESSA,123631,L01XE02;L01EB01,iressa
+Irinotecan,60838,L01XX19;L01CE02,irinotecan
+Irinotecan hydrochloide,74990,,irinotecan hydrochloide
+Irinotecan Hydrochloride,74990,,irinotecan hydrochloride
+Iron,23925,,iron
+Iron Dextran,,B03AC01,iron dextran
+Ismo,27661,C01DA14,ismo
+Isoniazid,3767,J04AC01,isoniazid
+Isoptin SR,62969,C08DA01,isoptin sr
+Isosorbide mononitrate,27661,C01DA14,isosorbide mononitrate
+Isotretinoin,5282379,D10BA01;D10AD04,isotretinoin
+Isoxaflutole,84098,,isoxaflutole
+Isradipine,3784,C08CA03,isradipine
+Istalol,5281056,S01ED01,istalol
+ISTODAX,5352062,L01XX39;L01XH02,istodax
+Itraconazole,55283,J02AC02,itraconazole
+Ivermectin,6321424,P02CF01,ivermectin
+JALYN,11679580,G04CA02;G04CB02,jalyn
+Jantoven,16204922,B01AA03,jantoven
+JANUMET,176518670,A10BD07,janumet
+Jasmiel,147740,,jasmiel
+Jatenzo,65157,,jatenzo
+Jentadueto,46861711,,jentadueto
+Jentadueto XR,46861711,A10BD07,jentadueto xr
+Jolessa,24706,G03AA07,jolessa
+JUNEL FE 28 DAY,5991,,junel fe 28 day
+Juxtapid,9853053,C10AX12,juxtapid
+KADCYLA,,L01XC32,kadcyla
+Kaitlib Fe,62925,G03AA05,kaitlib fe
+Kaletra,11979606,J05AR10,kaletra
+Kalliga,62957,,kalliga
+Kalydeco,16220172,R07AX02;R07AX30,kalydeco
+Kanamycin,6032,S01AA24;J01GB04;A07AA08,kanamycin
+Kapidex,9578005,A02BC06,kapidex
+Katerzia,44481893,,katerzia
+KAZANO,176523140,,kazano
+Kelnor 1/50,,G03AA07,kelnor 1/50
+Kenalog-10,6436,,kenalog-10
+Kenalog-40,6436,H02AB08,kenalog-40
+Keppra,5284583,N03AX14,keppra
+Ketek,3002190,J01FA15,ketek
+Ketoconazole,47576,J02AB02;D01AC08;G01AF11;H02CA03,ketoconazole
+Ketoprofen,3825,M02AA10;M01AE03,ketoprofen
+Ketorocaine L Kit,3776,D08AX05,ketorocaine l kit
+Ketorocaine LM Kit,3776,D08AX05,ketorocaine lm kit
+Ketorolac Tromethamine,84003,M01AB15,ketorolac tromethamine
+KEVZARA,,L04AC14,kevzara
+Khindivi,5754,H02AB09;D07AA02;D07XA01;S01BA02;S02BA01;S01CB03;A01AC03;C05AA01;A07EA02,khindivi
+Kimyrsa,53297457,,kimyrsa
+Kineret,,L04AC01,kineret
+KOMBIGLYZE,56842229,A10BD07,kombiglyze
+Konvomep,24848114,,konvomep
+Kovanaze,59054565,,kovanaze
+Kyzatrex,65157,G03BA03,kyzatrex
+Lacosamide,219078,N03AX18,lacosamide
+Lacosamide Oral Solution,219078,N03AX18,lacosamide oral solution
+Lactated Ringers,56841910,,lactated ringers
+Lactated Ringers and Dextrose,56841910,V06DC01;B05CX01;V04CA02,lactated ringers and dextrose
+LAMICTAL,3878,N03AX09,lamictal
+Lamivudine,60825,J05AF05,lamivudine
+Lamotrigine,3878,N03AX09,lamotrigine
+Lamotrigine Extended Release,3878,N03AX09,lamotrigine extended release
+LANOXIN,2724385,C01AA05,lanoxin
+Lanreotide Acetate,6918010,H01CB03,lanreotide acetate
+Lansoprazole,3883,A02BC03,lansoprazole
+"Lansoprazole, Amoxicillin, Clarithromycin",3883,A02BC03;J01CA04;J01FA09,"lansoprazole, amoxicillin, clarithromycin"
+Lanthanum carbonate,168924,V03AE03,lanthanum carbonate
+Lantus,118984454,A10AE04,lantus
+Lapatinib,208908,L01EH01;L01XE07,lapatinib
+Larin 24 Fe,,G03AA07,larin 24 fe
+LASIX ONYU,,C03CA01,lasix onyu
+Latuda,11237860,N05AE05,latuda
+LAZANDA,13810,N02AB03,lazanda
+Ledipasvir,67505836,J05AP51,ledipasvir
+Ledipasvir and Sofosbuvir,67505836,J05AX15;J05AP08,ledipasvir and sofosbuvir
+Levamlodipine,9822750,C08CA17,levamlodipine
+LEVAQUIN,149096,J01MA12;S01AE05,levaquin
+Levemir,16137271,A10AE05,levemir
+Levetiracetam,5284583,N03AX14,levetiracetam
+Levitra,135400189,G04BE09,levitra
+Levobunolol Hydrochloride,5284409,S01ED03,levobunolol hydrochloride
+Levodopa,6047,N04BA01;N04BA02,levodopa
+Levofloxacin,149096,J01MA12;S01AE05,levofloxacin
+Levomilnacipran,6917779,N06AX28,levomilnacipran
+Levonest,24706,G03AA07,levonest
+Levonorgestrel,13109,G03AD01;G03FB01;G03AC03;G02BA03,levonorgestrel
+levonorgestrel and ethinyl estradiol,13109,G03AD01;G03FB01;G03AC03;G02BA03;G03AA07;G03CA01;L02AA03,levonorgestrel and ethinyl estradiol
+LEVONORGESTREL AND ETHINYL ESTRADIOL AND ETHINYL ESTRADIOL,13109,G03AD01;G03FB01;G03AC03;G02BA03;G03AA07;G03CA01;L02AA03,levonorgestrel and ethinyl estradiol and ethinyl estradiol
+Levonorgetsrel and Ethinyl Estradiol,5991,G03AA07;G03CA01;L02AA03,levonorgetsrel and ethinyl estradiol
+Levora,24706,G03AA07,levora
+Levothroid,23666112,H03AA01,levothroid
+Levothyroxine,5819,H03AA01,levothyroxine
+Levothyroxine Sodium,23666112,H03AA01,levothyroxine sodium
+LEVOXYL,23666112,H03AA01,levoxyl
+Lexapro,146571,N06AB10,lexapro
+Lextol,5018304,,lextol
+Librax,3080646,,librax
+LICART,114753,,licart
+Lidocaine,3676,N01BB02;S02DA01;R02AD02;C01BB01;C05AD01;S01HA07;D04AB01,lidocaine
+Lidocaine Hydrochloride,6314,"C01BB01, N01BB02",lidocaine hydrochloride
+Lidocaine Hydrochloride and Dextrose,6314,V06DC01;B05CX01;V04CA02,lidocaine hydrochloride and dextrose
+LIKMEZ,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,likmez
+Linagliptin,10096344,A10BH05,linagliptin
+Lincomycin,3000540,J01FF02,lincomycin
+Linezolid,441401,J01XX08,linezolid
+Lipitor,60822,C10AA05,lipitor
+Lipofen,3339,C10AB05,lipofen
+LISDEXAMFETAMINE DIMESYLATE,11597697,N06BA12,lisdexamfetamine dimesylate
+Lisinopril,5362119,C09AA03,lisinopril
+lisinopril and hydrochlorothiazide,5362119,C09AA03;C03AA03;C09DX03,lisinopril and hydrochlorothiazide
+Lithane,11125,N05AN01,lithane
+Lithium carbonate,11125,N05AN01,lithium carbonate
+Lithium cation,28486,,lithium cation
+Lixofen,5018304,,lixofen
+Lo-Zumandimine,147740,,lo-zumandimine
+LODOCO,6167,M04AC01,lodoco
+Loestrin,63020,,loestrin
+LOFENA,23667642,,lofena
+LOJAIMIESS,5991,G03AA07;G03CA01;L02AA03,lojaimiess
+Loperamide Hydrochloride,71420,A07DA03,loperamide hydrochloride
+Lopid,3463,C10AB04,lopid
+Lopinavir,92727,J05AR10,lopinavir
+Lopreeza,3045253,,lopreeza
+LOPRESSOR,,C07AB02,lopressor
+Lorazepam,3958,N05BA06,lorazepam
+LORYNA,147740,,loryna
+Losartan,3961,C09CA01,losartan
+Losartan Potassium,11751549,C09CA01,losartan potassium
+Losartan Potassium and Hydrochlorothiazide,11751549,C03AA03;C09DX03,losartan potassium and hydrochlorothiazide
+"Losartan potassium Tablets, 100 mg",11751549,C09CA01,"losartan potassium tablets, 100 mg"
+"Losartan potassium Tablets, 25 mg",11751549,C09CA01,"losartan potassium tablets, 25 mg"
+"Losartan potassium Tablets, 50 mg",11751549,C09CA01,"losartan potassium tablets, 50 mg"
+Losatan Potassium,11751549,C09CA01,losatan potassium
+Losortan Potassium,11751549,C09CA01,losortan potassium
+Lotrel,9876522,C09DB02,lotrel
+Lovastatin,53232,C10AA02,lovastatin
+LOVAZA,9831414,C10AX06,lovaza
+Low-Ogestrel,24706,G03AA07,low-ogestrel
+Luliconazole,3003141,D01AC18,luliconazole
+Lumefantrine,6437380,,lumefantrine
+Lumefantrine co-artemether,165411903,P01BF01,lumefantrine co-artemether
+Lunesta,969472,N05CF04,lunesta
+lurasidone hydrochloride,11237860,N05AE05,lurasidone hydrochloride
+Lutera,,G03AA07,lutera
+Luzu,3003141,D01AC18,luzu
+LYLLANA,5757,G03CA03,lyllana
+LYUMJEV,16132438,A10AB04;A10AD04;A10AC04,lyumjev
+Macitentan,16004692,C02KX04,macitentan
+Magnesium cation,888,,magnesium cation
+Magnesium hydroxide,73981,G04BX01;A02AA04,magnesium hydroxide
+Magnesium Sulfate in Dextrose,24083,A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,magnesium sulfate in dextrose
+MALARONE,,P01BF01,malarone
+Maltose,439186,,maltose
+MARLISSA,24706,G03AA07,marlissa
+Mavenclad,20279,L04AA40;L01BB04,mavenclad
+Mavik,5484727,C09AA10,mavik
+Maxaquin,68624,J01MA07,maxaquin
+Medroloan II SUIK,5877,,medroloan ii suik
+Medroloan SUIK,5877,,medroloan suik
+Medroxyprogesterone,10631,G03AC06;L02AB02;G03DA02,medroxyprogesterone
+Medroxyprogesterone acetate,6279,G03DA02;G03AC06,medroxyprogesterone acetate
+Medroxyprogesterone Acetate Injectable Suspension,6279,G03DA02;G03AC06,medroxyprogesterone acetate injectable suspension
+Mefenamic acid,4044,M01AG01,mefenamic acid
+Mefloquine Hydrochloride,65329,P01BE01,mefloquine hydrochloride
+Megestrol acetate,11683,L02AA03,megestrol acetate
+MELEYA,6230,G03FA01;G03DC02;G03AC01,meleya
+Meloxicam,54677470,M01AC06,meloxicam
+Melphalan,460612,L01AA03,melphalan
+Melphalan Hydrochloride,9927978,L01AA03,melphalan hydrochloride
+Menostar,5757,G03CA03,menostar
+Meperidine HCl,5750,N02AB02,meperidine hcl
+Meperidine Hydrochloride,5750,N02AB02,meperidine hydrochloride
+Metformin,4091,A10BA02,metformin
+Metformin ER 500 mg,14219,A10BA02,metformin er 500 mg
+Metformin HCl,14219,A10BA02,metformin hcl
+Metformin Hydrochloride,14219,A10BA02,metformin hydrochloride
+METFORMIN HYDROCHLORIDE EXTENDED RELEASE,14219,A10BA02,metformin hydrochloride extended release
+Metformin Hydrochloride Extended-Release,14219,A10BA02,metformin hydrochloride extended-release
+Metformin Hydrochloride Extended-Release 500mg,14219,A10BA02,metformin hydrochloride extended-release 500mg
+Metformin Hydrochloride Oral Solution,14219,A10BA02,metformin hydrochloride oral solution
+Methadone,4095,N07BC02,methadone
+METHADONE HYDROCHLORIDE,14184,,methadone hydrochloride
+Methadone Hydrocloride,14184,N07BC02,methadone hydrocloride
+METHADOSE,14184,N07BC02,methadose
+METHADOSE DISPERSIBLE,14184,N07BC02,methadose dispersible
+Methamidophos,4096,,methamidophos
+Methamphetamine Hydrochloride,66124,,methamphetamine hydrochloride
+Methimazole,1349907,H03BB02,methimazole
+Methocarbamol and Aspirin,4107,M03BA03;N02BA01;A01AD05;B01AC06,methocarbamol and aspirin
+Methotrexate,126941,L04AX03;L01BA01,methotrexate
+Methylene blue,6099,V03AB17;V04CG05,methylene blue
+Methylphenidate Hydrochloride,9280,N06BA04,methylphenidate hydrochloride
+Methylprednisolone,6741,H02AB04;D07AA01;D10AA02,methylprednisolone
+Methylprednisolone Acetate,5877,H02AB04,methylprednisolone acetate
+Methylprednisolone Sodium Succinate,23680530,H02AB04,methylprednisolone sodium succinate
+Metoclopramide,4168,A03FA01,metoclopramide
+METOCLOPRAMIDE hydrochloride,441347,A03FA01,metoclopramide hydrochloride
+Metoprolol,4171,C07AB02,metoprolol
+Metoprolol Tartrate,441308,C07AB02,metoprolol tartrate
+Metoprolol Tartrate and Hydrochlorothiazide,441308,C03AA03;C09DX03,metoprolol tartrate and hydrochlorothiazide
+METROGEL,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,metrogel
+Metronidazole,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,metronidazole
+metronidazole vaginal,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,metronidazole vaginal
+Metronidazole Vaginal Gel,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,metronidazole vaginal gel
+"Metronidazole Vaginal Gel, 0.75%",4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,"metronidazole vaginal gel, 0.75%"
+Mexiletine HCl,21467,C01BB02,mexiletine hcl
+Mexiletine Hydrochloride,21467,C01BB02,mexiletine hydrochloride
+Mibelas 24 Fe,,,mibelas 24 fe
+Micafungin,23666118,J02AX05,micafungin
+Micafungin in Sodium Chloride,23666118,,micafungin in sodium chloride
+Micardis,65999,C09CA07;C09DB04,micardis
+Micardis HCT,216293,C09DA07,micardis hct
+Miconazole,4189,D01AC02;S02AA13;G01AF04;J02AB01;A07AC01;A01AB09,miconazole
+Microgestin 1/20,,G03AA07,microgestin 1/20
+Microgestin Fe,6433164,B03AA02,microgestin fe
+Microgestin Fe 1/20,,G03AA,microgestin fe 1/20
+Midazolam,4192,N05CD08,midazolam
+Midazolam Hydrochloride,43032,N05CD08,midazolam hydrochloride
+MIDAZOLAM IN 0.8% SODIUM CHLORIDE,,N05CD08,midazolam in 0.8% sodium chloride
+MIDODRINE HYDROCHLORIDE,18340,,midodrine hydrochloride
+Miglustat,51634,A16AX06,miglustat
+Migraine Pack,59772,,migraine pack
+Mili,9571023,,mili
+Mimvey,3045253,,mimvey
+Minivelle,5757,G03CA03,minivelle
+Minocycline,54675783,J01AA08,minocycline
+Minocycline Hydrochloride,54685925,J01AA08,minocycline hydrochloride
+Mirabegron,9865528,G04BD12,mirabegron
+Mirapex,119570,N04BC05,mirapex
+Mirtazapine,4205,N06AX11,mirtazapine
+Misoprostol,5282381,A02BB01;G02AD06,misoprostol
+Mixed Salts of a Single Entity Amphetamine Product,,N06BA01,mixed salts of a single entity amphetamine product
+Mixed Salts of a Single-Entity Amphetamine Product,3007,N06BA01,mixed salts of a single-entity amphetamine product
+Modafinil,4236,N06BA07,modafinil
+Moexipril Hydrochloride,54889,,moexipril hydrochloride
+Mometasone,441335,D07AC13;R03BA07;R01AD09;D07XC03,mometasone
+Mometasone furoate,441336,,mometasone furoate
+MONO-LINYAH,9571023,,mono-linyah
+Monomethyl fumarate,5369209,,monomethyl fumarate
+MonoNessa,9571023,,mononessa
+Monopotassium phosphate,516951,,monopotassium phosphate
+montelukast sodium,23663996,R03DC03,montelukast sodium
+Morphine,5288826,N02AA01,morphine
+Morphine Sulfate,16051935,N02AA01,morphine sulfate
+MOTPOLY XR,219078,N03AX18,motpoly xr
+MOUNJARO,,A10BX08,mounjaro
+MOXATAG,33613,J01CA04,moxatag
+Moxifloxacin,152946,J01MA14;S01AE07,moxifloxacin
+Moxifloxacin Hydrochloride,101526,J01MA14,moxifloxacin hydrochloride
+"Moxifloxacin Hydrochloride Tablets, 400 mg",101526,J01MA14,"moxifloxacin hydrochloride tablets, 400 mg"
+Multaq,208898,C01BD07,multaq
+Multi-Specialty Kit,3776,D08AX05,multi-specialty kit
+MultiHance,6918204,V08CA06,multihance
+Multitam,135398658,B03BB01;V04CX02,multitam
+MVASI,,L01XC07,mvasi
+Mycamine,477468,J02AX05,mycamine
+Mycapssa,383414,H01CB02,mycapssa
+Mycobutin,135398743,J04AB04,mycobutin
+Mycophenolate mofetil,5281078,L04AA06,mycophenolate mofetil
+Mycophenolic acid,446541,L04AA06,mycophenolic acid
+MYDAYIS,44149306,N06BA01,mydayis
+MYHIBBIN,5281078,L04AA06,myhibbin
+Myorisan,5282379,D10BA01;D10AD04,myorisan
+Myrbetriq,9865528,G04BD12,myrbetriq
+Nabumetone,4409,M01AX01,nabumetone
+Nacellate Solution 0.9% - 1000mL,5234,,nacellate solution 0.9% - 1000ml
+Nacellate Solution 0.9% - 250mL,5234,B05XA01,nacellate solution 0.9% - 250ml
+Nacellate Solution 0.9% - 500mL,5234,,nacellate solution 0.9% - 500ml
+NADH,439153,,nadh
+Nadolol,39147,C07AA12,nadolol
+Nadolol and Bendroflumethiazide,39147,C07AA12;C03AA01,nadolol and bendroflumethiazide
+Nafcillin,8982,J01CF06,nafcillin
+Nalbuphine,5311304,N02AF02,nalbuphine
+Nalbuphine Hydrochloride,5360733,,nalbuphine hydrochloride
+Nalocet,11993742,,nalocet
+Naloxone,5284596,V03AB15;N02AA55;A06AH04,naloxone
+Nandrolone decanoate,9677,A14AB01,nandrolone decanoate
+Naprelan,23681059,M01AE02,naprelan
+Naprotin,156391,M01AE02;G02CC02;M02AA12,naprotin
+Naproxen,156391,M01AE02;G02CC02;M02AA12,naproxen
+Naproxen and esomeprazole magnesium,156391,M01AE02;G02CC02;M02AA12,naproxen and esomeprazole magnesium
+Naproxen Oral Suspension,156391,M01AE02;G02CC02;M02AA12,naproxen oral suspension
+Naproxen Sodium,23681059,M01AE02,naproxen sodium
+Natazia,9874560,G03AA12,natazia
+Nateglinide,5311309,A10BX03,nateglinide
+Natesto,6013,G03BA03,natesto
+Nebivolol,71301,C07AB12,nebivolol
+Nebivolol Hydrochloride,24866733,C07AB12,nebivolol hydrochloride
+Necon,63022,,necon
+Necon 0.5/35,,G03AA01,necon 0.5/35
+Nefazodone,4449,N06AX06,nefazodone
+Nefazodone hydrochloride,54911,N06AX06,nefazodone hydrochloride
+NEFAZODONE HYDROCHLORIDE,54911,,nefazodone hydrochloride
+Nelfinavir,64143,J05AE04,nelfinavir
+Nembutal Sodium,23676152,,nembutal sodium
+Nerandomilast,166177189,,nerandomilast
+Neurontin,3446,N03AX12;N02BF01,neurontin
+Nevirapine,4463,J05AG01,nevirapine
+Nexavar,406563,L01EX02,nexavar
+NEXIUM,9568613,A02BC05,nexium
+Nexterone,441325,C01BD01,nexterone
+NEXTERONE (AMIODARONE HCI),441325,C01BD01,nexterone (amiodarone hci)
+Ngenla,,H01AC01,ngenla
+Nicardipine Hydrochloride,41114,C08CA04,nicardipine hydrochloride
+Nicardipine Hydrochloride in Sodium Chloride,41114,,nicardipine hydrochloride in sodium chloride
+Nicotinamide,936,A11HA01,nicotinamide
+Nifediac CC,4485,C08CA05,nifediac cc
+Nifedipine,4485,C08CA05,nifedipine
+Nikki,147740,,nikki
+Nilutamide,4493,L02BB02,nilutamide
+Nimodipine,4497,C08CA06,nimodipine
+NIRAVAM,2118,N05BA12,niravam
+Nitisinone,115355,A16AX04,nitisinone
+Nitrate,943,,nitrate
+Nitroglycerin,4510,C01DA02;C05AE01,nitroglycerin
+Nitroglycerin In Dextrose,4510,C01DA02,nitroglycerin in dextrose
+nitroglycerin lingual,4510,C01DA02;C05AE01,nitroglycerin lingual
+Nitroglycerin Slocaps,4510,C01DA02;C05AE01,nitroglycerin slocaps
+Nitroglycerin Transdermal System,4510,C01DA02;C05AE01,nitroglycerin transdermal system
+Nitrolingual,4510,C01DA02;C05AE01,nitrolingual
+NitroMist,4510,C01DA02;C05AE01,nitromist
+Nitrostat,4510,C01DA02;C05AE01,nitrostat
+Nordazepam,2997,N05BA16,nordazepam
+Norditropin,,H01AC01,norditropin
+Norelgestromin and Ethinly Estradiol,62930,,norelgestromin and ethinly estradiol
+norelgestromin and ethinyl estradiol,62930,G03AA07;G03CA01;L02AA03,norelgestromin and ethinyl estradiol
+Norepinephrine,439260,C01CA03,norepinephrine
+Norethindrone acetate,5832,,norethindrone acetate
+NORETHINDRONE ACETATE AND ETHINYL ESTRADIOL,5832,G03AA07;G03CA01;L02AA03,norethindrone acetate and ethinyl estradiol
+Norethindrone Acetate and Ethinyl Estradiol and Ferrous Fumarate,5832,G03AA07;G03CA01;L02AA03;B03AA02,norethindrone acetate and ethinyl estradiol and ferrous fumarate
+"Norethindrone Acetate and Ethinyl Estradiol, and Ferrous Fumarate",5832,G03AA07;G03CA01;L02AA03;B03AA02,"norethindrone acetate and ethinyl estradiol, and ferrous fumarate"
+Norethindrone and ethinyl estradiol,6230,G03FA01;G03DC02;G03AC01;G03AA07;G03CA01;L02AA03,norethindrone and ethinyl estradiol
+Norethindrone and Ethinyl Estradiol and Ferrous Fumarate,6230,G03FA01;G03DC02;G03AC01;G03AA07;G03CA01;L02AA03;B03AA02,norethindrone and ethinyl estradiol and ferrous fumarate
+Norethisterone,6230,G03FA01;G03DC02;G03AC01,norethisterone
+Norgestimate and Ethinyl Estradiol,6540478,G03AA07;G03CA01;L02AA03,norgestimate and ethinyl estradiol
+NORLIQVA,60496,,norliqva
+Northera,92974,C01CA27,northera
+Nortriptyline,4543,N06AA10,nortriptyline
+Norvasc,2162,C08CA01,norvasc
+NovoLog,16132418,A10AB05;A10AD05,novolog
+NovoLog Mix 70/30,,A10AB05,novolog mix 70/30
+Nucynta,9838021,N02AX06,nucynta
+NULOJIX,,L04AA30,nulojix
+NUMBRINO,656832,,numbrino
+Nutropin AQ NuSpin 5,,H01AC01,nutropin aq nuspin 5
+NuvaRing,9960701,,nuvaring
+Nuvessa,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,nuvessa
+Nuvigil,9690109,N06BA13,nuvigil
+Nymalize,4497,C08CA06,nymalize
+Nymyo,9571023,,nymyo
+OBREDON,57404542,,obredon
+Ocaliva,447715,A05AA04,ocaliva
+OCELLA,147740,G03AA12,ocella
+OCREVUS,,L04AA32,ocrevus
+Octreotide,448601,H01CB02,octreotide
+Octreotide acetate,155804637,H01CB02,octreotide acetate
+Ofev,135476717,L01EX23,ofev
+OFIRMEV (ACETAMINOPHEN),1983,N02BE01,ofirmev (acetaminophen)
+Ofloxacin,4583,J01MA01;S02AA16;S01AE01,ofloxacin
+Olanzapine,135398745,N05AH03,olanzapine
+Olanzapine and Fluoxetine,135398745,N05AH03;N06AB03,olanzapine and fluoxetine
+Olmesartan,158781,C09CA08,olmesartan
+Olmesartan Medoxomil,130881,C09CA08,olmesartan medoxomil
+olmesartan medoxomil / amlodipine besylate / hydrochlorothiazide,130881,C09CA08;C03AA03;C09DX03,olmesartan medoxomil / amlodipine besylate / hydrochlorothiazide
+Olmesartan medoxomil Amlodipine and Hydrochlorothiazide,3639,C03AA03;C09DX03,olmesartan medoxomil amlodipine and hydrochlorothiazide
+olmesartan medoxomil and amlodipine besylate and hydrochlorothiazide,130881,C09CA08;C03AA03;C09DX03,olmesartan medoxomil and amlodipine besylate and hydrochlorothiazide
+Olmesartan Medoxomil and Hydrochlorothiazide,130881,C09CA08;C03AA03;C09DX03,olmesartan medoxomil and hydrochlorothiazide
+"Olmesartan Medoxomil, Amlodipine and Hydrochlorothiazide",3639,C03AA03;C09DX03,"olmesartan medoxomil, amlodipine and hydrochlorothiazide"
+"Olmesartan Medoxomil, Amlodipine and Hydrochlorothiazide 20/5/12.5 mg",130881,C09CA08;C08CA01,"olmesartan medoxomil, amlodipine and hydrochlorothiazide 20/5/12.5 mg"
+Omega-3-Acid Ethyl Ester,9831414,C10AX06,omega-3-acid ethyl ester
+Omega-3-acid ethyl esters,,C10AX06,omega-3-acid ethyl esters
+Omegaven,133082085,,omegaven
+Omeprazole,4594,A02BC01,omeprazole
+Omeprazole and Sodium Bicarbonate,4594,A02BC01;B05CB04;B05XA02,omeprazole and sodium bicarbonate
+Omeprazole Delayed-Release,4594,A02BC01,omeprazole delayed-release
+OMEPRAZOLE DR,4594,A02BC01,omeprazole dr
+omeprazole sodium bicarbonate,24848114,A02BC01;B05CB04;B05XA02,omeprazole sodium bicarbonate
+"Omeprazole, Sodium bicarbonate",24848114,A02BC01;B05CB04;B05XA02,"omeprazole, sodium bicarbonate"
+Omeprazole/Bicarbonate,4594,A02BC01,omeprazole/bicarbonate
+Omeprazole/Sodium Bicarbonate,24848114,A02BC01;B05CB04;B05XA02,omeprazole/sodium bicarbonate
+Omnaris,6918155,R03BA08;R01AD13,omnaris
+Omnitrenidol,3776,D08AX05,omnitrenidol
+Omnitrope,,H01AC01,omnitrope
+Ondansetron,4595,A04AA01,ondansetron
+Ondansetron HCL,68647,A04AA01,ondansetron hcl
+Ondansetron Hydrochloride,68647,A04AA01,ondansetron hydrochloride
+ONYDA XR,20179,,onyda xr
+OPIPZA,60795,N05AX12,opipza
+Orabloc,32170,N01BB58;N01BB08,orabloc
+Orapred,441409,H02AB06,orapred
+Oravig,4189,D01AC02;S02AA13;G01AF04;J02AB01;A07AC01;A01AB09,oravig
+Orbactiv,53297457,,orbactiv
+Orgovyx,10348973,L02BX04,orgovyx
+ORKAMBI,71494926,,orkambi
+Orlistat,3034010,A08AB01,orlistat
+Ortho Tri Cyclen,9571023,G03AA12,ortho tri cyclen
+ORTHO TRI CYCLEN Lo,9571023,G03AA12,ortho tri cyclen lo
+Osphena,3036505,G03XC05,osphena
+Otrexup,126941,L04AX03;L01BA01,otrexup
+Oxacillin,6196,J01CF04,oxacillin
+Oxaliplatin,9887053,L01XA03,oxaliplatin
+Oxandrin,5878,A14AA08,oxandrin
+Oxandrolone,5878,A14AA08,oxandrolone
+Oxaprozin,4614,M01AE12,oxaprozin
+OXAYDO,5462350,N02AA05,oxaydo
+Oxcarbazepine,34312,N03AF02,oxcarbazepine
+OXTELLAR XR,34312,N03AF02,oxtellar xr
+Oxycodone,5284603,N02AA05,oxycodone
+Oxycodone and Acetaminophen,5284603,N02AA05;N02BE01,oxycodone and acetaminophen
+Oxycodone and Aspirin,5284603,N02AA05;N02BA01;A01AD05;B01AC06,oxycodone and aspirin
+Oxycodone HCl,5462350,N02AA05,oxycodone hcl
+Oxycodone HCl Controlled-Release,5462350,N02AA05,oxycodone hcl controlled-release
+Oxycodone Hydrochloride,5462350,N02AA05,oxycodone hydrochloride
+oxycodone hydrochloride and acetaminophen,5462350,N02BE01,oxycodone hydrochloride and acetaminophen
+Oxycodone Hydrochloride Oral Solution,5462350,N02AA05,oxycodone hydrochloride oral solution
+OxyContin,5284603,N02AA05,oxycontin
+OXYMORPHONE HYDROCHLORIDE,5359390,,oxymorphone hydrochloride
+PACERONE,441325,C01BD01,pacerone
+Paclitaxel,36314,L01CD01,paclitaxel
+palonosetron hydrochloride,6918303,A04AA05,palonosetron hydrochloride
+Palynziq,86278362,A16AB19,palynziq
+Pancrelipase,,A09AA02,pancrelipase
+Pancrelipase protease,,A09AA02,pancrelipase protease
+Pantoprazole,4679,A02BC02,pantoprazole
+Pantoprazole Sodium,15008962,A02BC02,pantoprazole sodium
+Pantoprazole sodium delayed-release,15008962,A02BC02,pantoprazole sodium delayed-release
+Paricalcitol,5281104,H05BX02,paricalcitol
+PARNATE,19493,N06AF02,parnate
+Paroxetine,43815,N06AB05,paroxetine
+Paroxetine Hydrochloride,62878,N06AB05,paroxetine hydrochloride
+PAXIL,43815,N06AB05,paxil
+PAXILCR,43815,N06AB05,paxilcr
+Paxlovid,155903259,J05AE30,paxlovid
+"PEG-3350, Electrolytes, and Ascorbate",54679076,,"peg-3350, electrolytes, and ascorbate"
+"PEG-3350, sodium chloride, sodium bicarbonate and potassium chloride",5234,S01XA03;A12CA01;B05CB01;B05XA03;B05CB04;B05XA02;A12BA01;B05XA01,"peg-3350, sodium chloride, sodium bicarbonate and potassium chloride"
+"PEG-3350, SODIUM SULFATE, SODIUM CHLORIDE, POTASSIUM CHLORIDE, SODIUM ASCORBATE AND ASCORBIC ACID",24436,A12CA02;A06AD13;S01XA03;A12CA01;B05CB01;B05XA03;A12BA01;B05XA01;S01XA15;G01AD03;A11GA01,"peg-3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate and ascorbic acid"
+Pegaspargase,,L01XX02,pegaspargase
+Pegasys,,L03AB11,pegasys
+Peginterferon alfa-2a,,L03AB11,peginterferon alfa-2a
+Pegloticase,,M04AC06,pegloticase
+Pemetrexed,135410875,L01BA04,pemetrexed
+Penicillin G Potassium,23664709,J01CE01,penicillin g potassium
+Penicillin G Sodium,23668834,J01CE01,penicillin g sodium
+PENNSAID,5018304,"M01AB05, M02AA15",pennsaid
+Pentamidine,4735,P01CX01,pentamidine
+Pentazocine,441278,N02AD01,pentazocine
+pentazocine and naloxone,441278,N02AD01;V03AB15;N02AA55;A06AH04,pentazocine and naloxone
+PENTAZOCINE HYDROCHLORIDE AND NALOXONE HYDROCHLORIDE,441277,,pentazocine hydrochloride and naloxone hydrochloride
+pentobarbital sodium,23676152,,pentobarbital sodium
+Pentoxifylline,4740,C04AD03,pentoxifylline
+Pepcid,5702160,A02BA03,pepcid
+Perforomist,53477580,R03AC13,perforomist
+Perindopril Erbumine,441313,C09AA04,perindopril erbumine
+Perphenazine and Amitriptyline Hydrochloride,4748,N05AB03,perphenazine and amitriptyline hydrochloride
+Perrigo Citalopram,77995,N06AB04,perrigo citalopram
+PERSERIS,5073,N05AX08,perseris
+Pfizerpen,23664709,,pfizerpen
+Phenelzine,3675,N06AF03,phenelzine
+Phenobarbital,4763,N03AA02,phenobarbital
+Phenobarbital Oral Solution,4763,N03AA02,phenobarbital oral solution
+Phenobarbital Sodium,23674889,N03AA02,phenobarbital sodium
+Phentermine,4771,A08AA01,phentermine
+phentermine and topiramate,4771,A08AA01;N03AX11,phentermine and topiramate
+Phentermine and Topiramate Extended-Release,4771,A08AA01,phentermine and topiramate extended-release
+Phenylbutazone,4781,M01AA01;M02AA01,phenylbutazone
+Phenylephrine,6041,S01FB01;R01AB01;R01BA03;R01AA04;S01GA05;C01CA06;C05AX06,phenylephrine
+Phenytek,657302,N03AB02,phenytek
+Phenytoin,1775,N03AB02,phenytoin
+Phenytoin Infatabs,1775,N03AB02,phenytoin infatabs
+Phenytoin Sodium,657302,N03AB02,phenytoin sodium
+Phosphate ion,1061,,phosphate ion
+Phylloquinone,5284607,B02BA01,phylloquinone
+Physician EZ Use Joint Tunnel and Trigger Kit,222,,physician ez use joint tunnel and trigger kit
+Pimecrolimus,6509979,D11AH02,pimecrolimus
+Pimozide,16362,N05AG02,pimozide
+Pioglitazole and metformin hydrochloride,14219,,pioglitazole and metformin hydrochloride
+Pioglitazone,4829,A10BG03,pioglitazone
+pioglitazone and glimepiride,4829,A10BG03;A10BB12,pioglitazone and glimepiride
+Pioglitazone and metformin,4829,A10BG03;A10BA02,pioglitazone and metformin
+Pioglitazone and metformin hydrochloride,4829,A10BG03,pioglitazone and metformin hydrochloride
+Pioglitazone HCL and Metformin HCL,60560,A10BG03,pioglitazone hcl and metformin hcl
+Pioglitazone Hydrochloride,60560,A10BG03,pioglitazone hydrochloride
+Pioglitazone Hydrochloride and Metformin Hydrochloride,60560,A10BG03,pioglitazone hydrochloride and metformin hydrochloride
+PIOGLITAZONEHYDROCHLORIDE,60560,A10BG03,pioglitazonehydrochloride
+Piperacillin and Tazobactam,43672,J01CR05;J01CA12;J01CG02,piperacillin and tazobactam
+Piperacillin and Tazobactam and Sodium Chloride,43672,J01CR05;J01CA12;J01CG02;S01XA03;A12CA01;B05CB01;B05XA03,piperacillin and tazobactam and sodium chloride
+"Piperacillin, Tazobactam",43672,J01CR05;J01CA12;J01CG02,"piperacillin, tazobactam"
+Pipracil,23666879,J01CA12,pipracil
+Pirfenidone,40632,L04AX05,pirfenidone
+Piroxicam,54676228,M01AC01;S01BC06;M02AA07,piroxicam
+Plasma-Lyte A,56841986,,plasma-lyte a
+Plavix,115366,B01AC04;B01AC03,plavix
+Polyethylene glycol,,A06AD15,polyethylene glycol
+"Polyethylene Glycol 3350, Sodium Chloride, Sodium Bicarbonate and Potassium Chloride - Unflavored",5234,S01XA03;A12CA01;B05CB01;B05XA03;B05CB04;B05XA02,"polyethylene glycol 3350, sodium chloride, sodium bicarbonate and potassium chloride - unflavored"
+Portia,24706,G03AA07,portia
+Potassium alum,24856,,potassium alum
+Potassium Chloride in Dextrose and Sodium Chloride,4873,A12BA01,potassium chloride in dextrose and sodium chloride
+Potassium Chloride in Lactated Ringers and Dextrose,5793,V06DC01;B05CX01;V04CA02,potassium chloride in lactated ringers and dextrose
+Pralidoxime,135398747,V03AB04,pralidoxime
+PRAMIPEXOLE DIHYDROCHLORIDE,119569,N04BC05,pramipexole dihydrochloride
+Pramlintide,70691388,A10BX05,pramlintide
+Prandin,65981,A10BX02,prandin
+PRAVASTATIN SODIUM,16759173,C10AA03,pravastatin sodium
+Praziquantel,4891,P02BA01,praziquantel
+Prazolamine,2576,M03BA02,prazolamine
+Prazosin,4893,C02CA01,prazosin
+Prazosin Hydrochloride,68546,C02CA01,prazosin hydrochloride
+Precose,9811704,A10BF01,precose
+Prednisolone,5755,S01BA04;S02BA03;C05AA04;A01AC04;H02AB06;D07AA03;R01AD02;S03BA02;S01CB02;A07EA01;D07XA02,prednisolone
+prednisolone sodium phosphate,441409,H02AB06,prednisolone sodium phosphate
+Prednisone,5865,A07EA03;H02AB07,prednisone
+Prednisone delayed release,,H02AB07,prednisone delayed release
+Premarin,45357473,G03CA57,premarin
+Premphase,75124299,,premphase
+Prempro,75124299,,prempro
+Prestalia,70675710,C09BB04,prestalia
+Prevacid,3883,A02BC03,prevacid
+Prevacid SoluTab,3883,A02BC03,prevacid solutab
+Previfem,9571023,,previfem
+PREVPAC,24847953,A02BD07,prevpac
+PREZCOBIX,57327017,J05AR14,prezcobix
+PREZISTA,213039,J05AE10,prezista
+Prilosec,4594,A02BC01,prilosec
+Pristiq,6918664,,pristiq
+Pro-C-Dure 5 Kit,6436,,pro-c-dure 5 kit
+Pro-C-Dure 6 Kit,6436,,pro-c-dure 6 kit
+Probenecid,4911,M04AB01,probenecid
+Probenecid and Colchicine,4911,M04AB01;M04AC01,probenecid and colchicine
+Procardia,4485,C08CA05,procardia
+PROCENTRA,5825,,procentra
+Profinac,5018304,,profinac
+Progesterone,5994,G03DA04,progesterone
+Progesterone vaginal insert,5994,G03DA04,progesterone vaginal insert
+Prograf,445643,L04AD02;D11AH01;D11AX14,prograf
+Proguanil,6178111,P01BB01,proguanil
+Prolate,12901,,prolate
+Proleukin,,L03AC01,proleukin
+Prometa,441333,,prometa
+Promethazine,4927,D04AA10;R06AD02,promethazine
+PROMETHAZINE DM,,"R06AD02,R05FA02",promethazine dm
+"Promethazine HCl, Phenylephrine HCl, Codeine Phosphate",6014,,"promethazine hcl, phenylephrine hcl, codeine phosphate"
+Promethazine Hydrochloride,6014,R06AD02,promethazine hydrochloride
+Promethazine Hydrochloride and Codeine Phosphate,6014,,promethazine hydrochloride and codeine phosphate
+Promethazine Hydrochloride and Dextromethorphan Hydrobromide,6014,"R06AD02,R05DA09",promethazine hydrochloride and dextromethorphan hydrobromide
+Promethazine with Codeine,4927,D04AA10;R06AD02;R05DA04,promethazine with codeine
+Prometrium,5994,G03DA04,prometrium
+Propafenone,4932,C01BC03,propafenone
+Propafenone HCl,36708,C01BC03,propafenone hcl
+Propafenone Hydrochloride,36708,C01BC03,propafenone hydrochloride
+Propofol,4943,N01AX10,propofol
+Propofol Injectable Emulsion,4943,N01AX10,propofol injectable emulsion
+Propoxyphene and Acetaminophen,10100,N02AC04;N02BE01,propoxyphene and acetaminophen
+Propoxyphene Napsylate and Acetaminophen,28332,N02BE01,propoxyphene napsylate and acetaminophen
+Propranolol,4946,C07AA05,propranolol
+Propranolol Hydrochloride,62882,C07AA05,propranolol hydrochloride
+Propylthiouracil,657298,H03BA02,propylthiouracil
+Proquin,62998,J01MA02;S02AA15;S03AA07;S01AE03,proquin
+Protamine,,V03AB01,protamine
+Protherix,6436,,protherix
+Protonix,4679,A02BC02,protonix
+PROVAYBLUE,6099,V03AB17;V04CG05,provayblue
+Provera,6279,G03DA02;G03AC06,provera
+PROVIGIL,4236,N06BA07,provigil
+Prozac,62857,N06AB03,prozac
+Pseudoephedrine,7028,R01BA02,pseudoephedrine
+PULMICORT,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,pulmicort
+PULMICORT FLEXHALER,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,pulmicort flexhaler
+PULMICORT RESPULES,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,pulmicort respules
+Pylera,73852571,,pylera
+Pyridoxine,1054,A11HA02,pyridoxine
+Qbrelis,5362119,C09AA03,qbrelis
+Qsymia,9848354,A08AA51,qsymia
+QUALAQUIN,16051948,P01AX02,qualaquin
+Quaternium-24,61906,,quaternium-24
+QUDEXY,5284627,N03AX11,qudexy
+Quetiapine,5002,N05AH04,quetiapine
+Quetiapine fumarate,5281025,N05AH04,quetiapine fumarate
+Quinapril,54892,C09AA06,quinapril
+Quinapril Hydrochloride,54891,C09AA06,quinapril hydrochloride
+Quinapril Hydrochloride and Hydrochlorothiazide,54891,C03AA03;C09DX03,quinapril hydrochloride and hydrochlorothiazide
+QUINAPRIL HYDROCHLORIDE/HYDROCHLOROTHIAZIDE,54891,C03AA03;C09DX03,quinapril hydrochloride/hydrochlorothiazide
+Quinidine,441074,C01BA01,quinidine
+Quinidine Gluconate,94328,C01BA01,quinidine gluconate
+Quinidine Sulfate,441326,C01BA02,quinidine sulfate
+QUININE SULFATE,16051948,P01BA02,quinine sulfate
+QUZYTTIR,55182,,quzyttir
+Rabeprazole Sodium,14720269,A02BC04,rabeprazole sodium
+rabeprazole sodium delayed-release,14720269,A02BC04,rabeprazole sodium delayed-release
+RALDESY,62935,,raldesy
+Raloxifene Hydrochloride,54900,G03XC01,raloxifene hydrochloride
+Ramipril,5362129,C09AA05,ramipril
+Ranitidine,3001055,A02BA02,ranitidine
+Ranitidine Hydrochloride,3033332,A02BA02,ranitidine hydrochloride
+Ranolazine,56959,C01EB18,ranolazine
+RAPAFLO,5312125,G04CA04,rapaflo
+Rasagiline,3052776,N04BD02,rasagiline
+Rasagiline mesylate,3052775,N04BD02,rasagiline mesylate
+Rasuvo,126941,L04AX03;L01BA01,rasuvo
+RAZADYNE,121587,N06DA04,razadyne
+Reclast,68740,M05BA08,reclast
+Reclipsen,62957,,reclipsen
+Recorlev,47576,J02AB02;D01AC08;G01AF11;H02CA03,recorlev
+REGLAN,441347,A03FA01,reglan
+Regorafenib,11167602,L01EX05;L01XE21,regorafenib
+Relugolix,10348973,L02BX04,relugolix
+REMERON,4205,N06AX11,remeron
+REMICADE,,L04AB02,remicade
+REMIFENTANIL HYDROCHLORIDE,60814,,remifentanil hydrochloride
+Remodulin,23663413,B01AC21,remodulin
+Renflexis,,L04AB02,renflexis
+Renvela,,V03AE03,renvela
+Repaglinide,65981,A10BX02,repaglinide
+REQUIP,68727,N04BC04,requip
+Reserpine,5770,C02AA02,reserpine
+Retapamulin,6918462,D06AX13,retapamulin
+Revonto,6604100,,revonto
+REYATAZ,158550,J05AE08,reyataz
+Reyvow,11610526,N02CC08,reyvow
+RHINOCORT AQUA,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,rhinocort aqua
+Riabni,,L01XC02,riabni
+Ribavirin,37542,J05AP01;J05AB04,ribavirin
+Ribociclib,44631912,L01EF02,ribociclib
+Riboflavin,493570,S01XA26;A11HA04,riboflavin
+Rifabutin,135415564,J04AB04,rifabutin
+Rifadin IV,135398735,J04AB02,rifadin iv
+Rifadin IV NOVAPLUS,135398735,J04AB02,rifadin iv novaplus
+Rifampin,135398735,J04AB02,rifampin
+Rilpivirine,6451164,J05AG05,rilpivirine
+Riomet,14219,A10BA02,riomet
+RISEDRONATE SODIUM,4194514,M05BA07,risedronate sodium
+RISPERDAL,5073,N05AX08,risperdal
+RISPERDAL CONSTA,5073,N05AX08,risperdal consta
+Risperidone,5073,N05AX08,risperidone
+Ritonavir,392622,J05AE03;J05AP53,ritonavir
+Rituxan,,L01XC02,rituxan
+Rituximab,,L01XC02,rituximab
+Rivaroxaban,9875401,B01AF01,rivaroxaban
+rivaroxaban granule,,B01AF01,rivaroxaban granule
+Rivastigmine Tartrate,6918078,N06DA03,rivastigmine tartrate
+Rivelsa,5991,G03AA07;G03CA01;L02AA03,rivelsa
+Rizatriptan,5078,N02CC04,rizatriptan
+Rocuronium,441290,M03AC09,rocuronium
+Roflumilast,449193,R03DX07;R03DX08;D05AX06,roflumilast
+Romidepsin,5352062,L01XX39;L01XH02,romidepsin
+Ropinirole,5095,N04BC04,ropinirole
+Ropinirole Hydrochloride,68727,N04BC04,ropinirole hydrochloride
+Rosiglitazone,77999,A10BG02,rosiglitazone
+Rosuvastatin,446157,C10AA07,rosuvastatin
+Rosuvastatin Calcium,5282455,C10AA07,rosuvastatin calcium
+rosuvstatin,,C10AA07,rosuvstatin
+Rosyrah,5991,G03AA07;G03CA01;L02AA03,rosyrah
+Roxicodone,5462350,N02AA05,roxicodone
+RoxyBond,5462350,,roxybond
+Rufinamide,129228,N03AF03,rufinamide
+Ruxience,,L01XC02,ruxience
+RYANODEX,6604100,M03GA01,ryanodex
+RYDAPT,9829523,L01EX10,rydapt
+Safyral,135616809,,safyral
+Salicylic acid,338,D01AE12;S01BC08,salicylic acid
+Salicylic Acid 6 percent,338,D01AE12;S01BC08,salicylic acid 6 percent
+Salmeterol,5152,R03AC12,salmeterol
+Salvax,338,D01AE12;S01BC08,salvax
+SALYCIM,338,D01AE12;S01BC08,salycim
+SAMSCA,443894,C03XA01,samsca
+Sancuso,5284566,A04AA02,sancuso
+Sandostatin,155804637,H01CB02,sandostatin
+Sandostatin LAR Depot,155804637,H01CB02,sandostatin lar depot
+Saquinavir,441243,J05AE01,saquinavir
+Sarilumab,,L04AC14,sarilumab
+SAVAYSA,25022378,B01AF03,savaysa
+SAVELLA,163701,,savella
+Saxagliptin and Metformin,11243969,A10BH03;A10BA02,saxagliptin and metformin
+Saxagliptin and Metformin Hydrochloride,11243969,A10BH03,saxagliptin and metformin hydrochloride
+SCEMBLIX,133082086,L01EA06,scemblix
+Sdamlo,60496,,sdamlo
+Seasonique,,G03AA07,seasonique
+Sensipar,156418,H05BX01,sensipar
+Sentraflox AM-10,305,,sentraflox am-10
+Sentrazolpidem PM-5,441338,,sentrazolpidem pm-5
+Septocaine and Epinephrine,32170,N01BB58;N01BB08;C01CA24;A01AD01;B02BC09;S01EA01;R03AA01;R01AA14,septocaine and epinephrine
+SEREVENT,,R03AC12,serevent
+SEROQUEL,5002,N05AH04,seroquel
+Serostim,,H01AC01,serostim
+Serotonin,5202,,serotonin
+Sertraline,68617,N06AB06,sertraline
+sertraline HCl,63009,N06AB06,sertraline hcl
+Sertraline Hydrochloride,63009,N06AB06,sertraline hydrochloride
+Sevelamer,,V03AE03,sevelamer
+Sevelamer Carbonate for Oral Suspension,,V03AE02,sevelamer carbonate for oral suspension
+Sevoflurane,5206,N01AB08,sevoflurane
+"Sevoflurane, (Volatile for Inhalation)",5206,N01AB08,"sevoflurane, (volatile for inhalation)"
+Seysara,71296095,,seysara
+SHAROBEL,6230,G03FA01;G03DC02;G03AC01,sharobel
+Signifor LAR,11982961,H01CB04,signifor lar
+Sildenafil,135398744,G04BE03,sildenafil
+Sildenafil Citrate,135413523,G04BE03,sildenafil citrate
+Silenor,6419921,N06AA12,silenor
+Silodosin,5312125,G04CA04,silodosin
+Simcor,9893536,,simcor
+SIMPONI ARIA,,L04AB06,simponi aria
+Simvastatin,54454,C10AA01,simvastatin
+SINGULAIR,23663996,R03DC03,singulair
+Sirolimus,5284616,L04AA10;S01XA23;L01EG04;L04AH01,sirolimus
+Sitagliptin,4369359,A10BH01,sitagliptin
+Sitagliptin and Metformin Hydrochloride,4369359,A10BH01,sitagliptin and metformin hydrochloride
+SOAANZ,41781,C03CA04,soaanz
+Sodium bicarbonate,516892,B05CB04;B05XA02,sodium bicarbonate
+Sodium chloride,5234,S01XA03;A12CA01;B05CB01;B05XA03,sodium chloride
+Sodium oxybate,23663870,N07XX04;B05XA02;N01AX11,sodium oxybate
+"SODIUM SULFATE, POTASSIUM SULFATE AND MAGNESIUM SULFATE",24436,A12CA02;A06AD13;A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,"sodium sulfate, potassium sulfate and magnesium sulfate"
+"Sodium Sulfate, Potassium Sulfate and Magnesium Sulfate Oral",24436,A12CA02;A06AD13,"sodium sulfate, potassium sulfate and magnesium sulfate oral"
+"sodium sulfate, potassium sulfate, and magnesium sulfate",24436,A12CA02;A06AD13;A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,"sodium sulfate, potassium sulfate, and magnesium sulfate"
+"Sodium Sulfate, Potassium Sulfate, and Magnesium Sulfate Bowel Prep kit",24436,A12CA02;A06AD13,"sodium sulfate, potassium sulfate, and magnesium sulfate bowel prep kit"
+"SODIUM SULFATE, POTASSIUM SULFATE, MAGNESIUM SULFATE",24436,A12CA02;A06AD13;A06AD04;V04CC02;A12CC02;D11AX05;B05XA05,"sodium sulfate, potassium sulfate, magnesium sulfate"
+Sofosbuvir,45375808,J05AX15;J05AP08,sofosbuvir
+Sofosbuvir and Velpatasvir,45375808,J05AX15;J05AP08,sofosbuvir and velpatasvir
+SOGROYA,129894493,H01AC07,sogroya
+SOHONOS,10295295,M09AX11,sohonos
+Sojourn,5206,N01AB08,sojourn
+Solifenacin Succinate,216457,G04BD08,solifenacin succinate
+Soliqua 100/33,,"A10AE04, A10BJ07",soliqua 100/33
+Solodyn,54685925,J01AA08,solodyn
+Solu-Cortef,23694214,H02AB09,solu-cortef
+SOLU-MEDROL,23680530,H02AB04,solu-medrol
+Soma,2576,M03BA02,soma
+Somatostatin,16129706,H01CB01,somatostatin
+Somatotropin,,H01AC01,somatotropin
+SOMATULINE DEPOT,6918010,H01CB03,somatuline depot
+Sorbitan tristearate,15181202,,sorbitan tristearate
+Sotalol,5253,C07AA07,sotalol
+SOTALOL HYDROCHLORIDE,66245,C07AA07,sotalol hydrochloride
+Sotret,5282379,D10BA01;D10AD04,sotret
+SOTYLIZE,66245,,sotylize
+Sovaldi,45375808,J05AX15;J05AP08,sovaldi
+Sovaldi Access,45375808,J05AX15;J05AP08,sovaldi access
+Spironolactone,5833,C03DA01,spironolactone
+Spironolactone and Hydrochlorothiazide,5833,C03DA01;C03AA03;C09DX03,spironolactone and hydrochlorothiazide
+Sprintec,9571023,,sprintec
+SPRIX,84003,M01AB15,sprix
+SPRYCEL,3062316,L01EA02;L01XE06,sprycel
+St. John's Wort,,N06AX25,st. john's wort
+St.John's Wort,,N06AX25,st.john's wort
+St.John’s wort,,N06AX25,st.john’s wort
+Staxyn,135438569,G04BE09,staxyn
+Stiolto Respimat,16046056,R03AL05,stiolto respimat
+STRATTERA,54840,N06BA09,strattera
+Streptokinase,,B01AD01,streptokinase
+Streptomycin,19649,J01GA01;A07AA04,streptomycin
+Stribild,12043008,J05AR09,stribild
+Stribild Access,12043008,J05AR09,stribild access
+Striverdi Respimat,11711522,,striverdi respimat
+STROMECTOL,6321424,,stromectol
+SUBLOCADE,644073,N07BC01;N02AE01,sublocade
+Suboxone,,N07BC51,suboxone
+SUBSYS,3345,N02AB03;N01AH01,subsys
+Sufentanil Citrate,65494,,sufentanil citrate
+Sulbactam,130313,J01CG01,sulbactam
+Sulfamethoxazole,5329,J01EC01;J01EE01,sulfamethoxazole
+SULFAMETHOXAZOLE and TRIMETHOPRIM,5329,J01EC01;J01EE01;J01EA01,sulfamethoxazole and trimethoprim
+Sulfamethoxazole and Trimethoprim DS,5329,J01EC01;J01EE01,sulfamethoxazole and trimethoprim ds
+Sulfate ion,1117,,sulfate ion
+SULFATRIM,,J01EE01,sulfatrim
+Sulindac,1548887,M01AB02,sulindac
+Sumansetron,68647,,sumansetron
+Sumatriptan,5358,N02CC01,sumatriptan
+Sumatriptan and Naproxen Sodium,5358,N02CC01,sumatriptan and naproxen sodium
+Sumatriptan Succinate,59772,N02CC01,sumatriptan succinate
+Sumatriptan Succinate and Naproxen Sodium,59772,N02CC53,sumatriptan succinate and naproxen sodium
+SUPRAX,5362065,J01DD08,suprax
+Syeda,147740,,syeda
+SYMBICORT,,R03AK07,symbicort
+SYMDEKO,46199646,,symdeko
+SymlinPen,118984456,A10BX03,symlinpen
+SYMPAZAN,2789,N05BA09,sympazan
+Synjardy,,"A10BK03, A10BA02",synjardy
+Synthroid,23666112,H03AA01,synthroid
+Tacrolimus,445643,L04AD02;D11AH01;D11AX14,tacrolimus
+Tadalafil,110635,G04BE08,tadalafil
+Tafamidis,11001318,N07XX08,tafamidis
+TAKHZYRO,,B06AC16,takhzyro
+Tamoxifen Citrate,2733525,L02BA01,tamoxifen citrate
+TARINA 24 FE,6433164,B03AA02,tarina 24 fe
+Tarka,2520,C08DA01,tarka
+Tarpeyo,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,tarpeyo
+TASCENSO ODT,157010667,,tascenso odt
+Tazarotene,5381,D05AX05,tazarotene
+TAZORAC,5381,D05AX05,tazorac
+Tekturna,6918427,C09XA02,tekturna
+Tekturna HCT,56841573,C09XA52,tekturna hct
+Telaprevir,3010818,J05AP02,telaprevir
+Telithromycin,3002190,J01FA15,telithromycin
+Telmisartan,65999,C09CA07;C09DB04,telmisartan
+Telmisartan and Amlodipine,65999,C09CA07;C09DB04;C08CA01,telmisartan and amlodipine
+Telmisartan and Hydrochlorothiazide,65999,C09CA07;C09DB04;C03AA03;C09DX03,telmisartan and hydrochlorothiazide
+Temazepam,5391,N05CD07,temazepam
+Tembexa,483477,J05AB17,tembexa
+TEMODAR,5394,L01AX03,temodar
+Temozolomide,5394,L01AX03,temozolomide
+Tenofovir,464205,J05AF07,tenofovir
+Tenofovir disoproxil,5481350,J05AF07;J05AF13,tenofovir disoproxil
+Terbinafine,1549008,D01AE15;D01BA02,terbinafine
+Terbinafine Hydochloride,5282481,,terbinafine hydochloride
+Terbinafine Hydrochloride,5282481,D01AE02,terbinafine hydrochloride
+Teriflunomide,54684141,L04AA31;L04AK02,teriflunomide
+Testim,6013,G03BA03,testim
+Testosterone,6013,G03BA03,testosterone
+"Testosterone Gel, 1%",6013,G03BA03,"testosterone gel, 1%"
+Tetraferric tricitrate decahydrate,90478690,,tetraferric tricitrate decahydrate
+Teveten HCT,56841546,C09DA08,teveten hct
+Thalomid,5426,L04AX02,thalomid
+Theo-24,2153,R03DA04,theo-24
+Theophylline,2153,R03DA04,theophylline
+Thiamine,1130,A11DA01,thiamine
+Thioridazine Hydrochloride,66062,N05AC02,thioridazine hydrochloride
+"Thyroid, porcine",23670461,,"thyroid, porcine"
+TIADYLT ER,62920,,tiadylt er
+Ticagrelor,9871419,B01AC24,ticagrelor
+Ticlopidine Hydrochloride,65335,B01AC05,ticlopidine hydrochloride
+Tigecycline,54686904,J01AA12,tigecycline
+Tikosyn,71329,C01BD04,tikosyn
+Timolol,33624,S01ED01;C07AA06,timolol
+Timolol GFS,5281056,S01ED01,timolol gfs
+Timolol hemihydrate,62933,S01ED01,timolol hemihydrate
+Timolol Maleate,5281056,S01ED01,timolol maleate
+timolol maleate ophthalmic gel forming solution,5281056,S01ED01,timolol maleate ophthalmic gel forming solution
+Timolol Maleate Ophthalmic Gel Forming Solution 0.5%,,S01ED01,timolol maleate ophthalmic gel forming solution 0.5%
+"Timolol Maleate Ophthalmic Gel Forming Solution, 0.25%",5281056,S01ED01,"timolol maleate ophthalmic gel forming solution, 0.25%"
+Timoptic,5281056,S01ED01,timoptic
+Timoptic-XE,5281056,S01ED01,timoptic-xe
+Tindamax,5479,J01XD02;P01AB02;G01AF21,tindamax
+Tindazole,5479,J01XD02;P01AB02;G01AF21,tindazole
+Tinidazole,5479,J01XD02;P01AB02;G01AF21,tinidazole
+Tipranavir,54682461,J05AE09,tipranavir
+Tizanidine,5487,M03BX02,tizanidine
+TIZANIDINE HYDROCHLORIDE,114869,M03BX02,tizanidine hydrochloride
+Tlando,65157,,tlando
+Tocilizumab,,L04AC07,tocilizumab
+Tocilizumab-anoh,,L04AC07,tocilizumab-anoh
+Tolazamide,5503,A10BB05,tolazamide
+Tolectin,5509,M01AB03;M02AA21,tolectin
+Tolevamer,58817179,,tolevamer
+Tolinase,5503,A10BB05,tolinase
+TOLMETIN SODIUM,23665411,,tolmetin sodium
+Tolterodine,443879,G04BD07,tolterodine
+Tolterodine Tartrate,443878,,tolterodine tartrate
+Tolvaptan,216237,C03XA01,tolvaptan
+TONMYA,22576,,tonmya
+Topamax,5284627,N03AX11,topamax
+Topiramate,5284627,N03AX11,topiramate
+Torasemide,41781,C03CA04,torasemide
+toremifene citrate,3005572,L02BA02,toremifene citrate
+Toronova II SUIK,84003,,toronova ii suik
+Toronova SUIK,84003,,toronova suik
+Toviaz,9849808,G04BD11,toviaz
+Toxicology Medicated Collection System,3014024,,toxicology medicated collection system
+Tramadol,33741,N02AX02,tramadol
+Tramadol HCL,63013,N02AX02,tramadol hcl
+TRAMADOL HCL AND ACETAMINOPHEN,63013,N02BE01,tramadol hcl and acetaminophen
+TRAMADOL HYDROCHLORIDE,63013,N02AX02,tramadol hydrochloride
+Tramadol Hydrochloride and Acetaminophen,63013,N02BE01,tramadol hydrochloride and acetaminophen
+Trandolapril,5484727,C09AA10,trandolapril
+Trandolapril and Verapamil Hydrochloride,5484727,C09AA10,trandolapril and verapamil hydrochloride
+Tranylcypromine,5530,N06AF04,tranylcypromine
+TRANYLCYPROMINE SULFATE,11473982,N06AF02,tranylcypromine sulfate
+Trastuzumab,,L01XC03,trastuzumab
+Trazodone,5533,N06AX05,trazodone
+Trazodone Hydrochloride,62935,N06AX05,trazodone hydrochloride
+Treprostinil,6918140,B01AC21,treprostinil
+Tretinoin,444795,D10AD51;D10AD01;L01XF01,tretinoin
+Treximet,23709079,N02CC53,treximet
+Trezix,56841818,,trezix
+Tri-Estarylla,9571023,,tri-estarylla
+Tri-Linyah,9571023,,tri-linyah
+TRI-LO-MARZIA,9571023,,tri-lo-marzia
+Tri-Lo-Sprintec,9571023,G03AA,tri-lo-sprintec
+Tri-Mili,9571023,,tri-mili
+Tri-Nymyo,9571023,,tri-nymyo
+Tri-Sprintec,9571023,G03AA13,tri-sprintec
+Tri-VyLibra,9571023,,tri-vylibra
+Tri-VyLibra Lo,9571023,,tri-vylibra lo
+Triamcinolone,31307,H02AB08;D07XB02;A01AC01;C05AA12;D07AB09;R01AD11;S01BA05;R03BA06,triamcinolone
+Triamcinolone Acetonide,6436,,triamcinolone acetonide
+Triamterene,5546,C03DB02,triamterene
+Triamterene and Hydrochlorothiazide,5546,C03DB02;C03AA03;C09DX03,triamterene and hydrochlorothiazide
+Triazolam,5556,N05CD05,triazolam
+Trichloroacetaldehyde,6407,,trichloroacetaldehyde
+Tricor,3339,C10AB05,tricor
+TRIESENCE,6436,,triesence
+Trikafta,165363555,,trikafta
+Trilipix,11350701,C10AB11,trilipix
+Triloan II SUIK,6436,,triloan ii suik
+Triloan SUIK,6436,,triloan suik
+Trimethoprim,5578,J01EE01;J01EA01,trimethoprim
+TriNessa,9571023,,trinessa
+Trintellix,56843850,N06AX26,trintellix
+Triumeq,54736666,J05AR13,triumeq
+Trivora,,G03AA07,trivora
+TRIZIVIR,,J05AR03,trizivir
+Trospium Chloride,5284631,G04BD07,trospium chloride
+Trovan,62960,J01MA12,trovan
+TRULICITY,,A10BJ09,trulicity
+Truxima,,L01XC02,truxima
+Tubocurarine,6000,M03AA02,tubocurarine
+Turalio,25151352,L01EX15,turalio
+Twirla,24706,G03AA07,twirla
+Tybost,25151504,V03AX03;J05AR14,tybost
+Tydemy,135616809,,tydemy
+Tygacil,54686904,J01AA12,tygacil
+TYKERB,208908,L01EH01;L01XE07,tykerb
+TYLENOL with Codeine,1983,N02BE01;R05DA04,tylenol with codeine
+TYVASO,6918140,B01AC21,tyvaso
+Tyvaso DPI,6918140,B01AC21,tyvaso dpi
+Uceris,5281004,A07EA06;R03AK07;D07AC09;R03BA02;R01AD05,uceris
+Ultiva,60814,,ultiva
+ULTRACET,,N02AJ13,ultracet
+ULTRAM ER,63013,N02AX02,ultram er
+Ultravist,3736,V08AB05,ultravist
+UNASYN,,J01CR01,unasyn
+Undecatrex,65157,,undecatrex
+Univasc,54889,,univasc
+Urea,1176,B05BC02;D02AE01,urea
+Urokinase,,B01AD03,urokinase
+Uroxatral,71764,G04CA01,uroxatral
+UZEDY,5073,N05AX08,uzedy
+VAFSEO,23634441,B03XA08,vafseo
+Vagifem,5757,G03CA03,vagifem
+Valproate Sodium,16760703,N03AG01,valproate sodium
+Valproic,3121,N03AG01,valproic
+Valproic acid,3121,N03AG01,valproic acid
+Valsartan,60846,C09CA03,valsartan
+Valsartan and Hydrochlorothiazide,60846,C09CA03;C03AA03;C09DX03,valsartan and hydrochlorothiazide
+Vandazole,4173,J01XD01;P01AB01;D06BX01;A01AB17;G01AF01,vandazole
+Vandetanib,3081361,L01EX04,vandetanib
+VANIQA,441361,,vaniqa
+Vardenafil,135400189,G04BE09,vardenafil
+Vardenafil Hydrochloride,135438569,,vardenafil hydrochloride
+Varubi,10311306,A04AD14,varubi
+Vascepa,9831415,C10AX06,vascepa
+Vasopressin,,H01BA01,vasopressin
+Veletri,6918475,,veletri
+Velivet,62957,,velivet
+Velpatasvir,67683363,,velpatasvir
+Velphoro,91663255,V03AE05,velphoro
+Venexa,135398658,B03BB01;V04CX02,venexa
+Venlafaxine,5656,N06AX16,venlafaxine
+Venlafaxine HCL,62923,N06AX16,venlafaxine hcl
+Venlafaxine Hydrochloride,62923,N06AX16,venlafaxine hydrochloride
+"venlafaxine hydrochloride, extended release",62923,N06AX16,"venlafaxine hydrochloride, extended release"
+Veramyst,9854489,R03AK10;R01AD12;R03BA09,veramyst
+Verapamil,2520,C08DA01,verapamil
+Verapamil Hydrochloride,62969,C08DA01,verapamil hydrochloride
+VERELAN PM,62969,C08DA01,verelan pm
+VESIcare,216457,G04BD08,vesicare
+Vestura,147740,,vestura
+VFEND,71616,J02AC03,vfend
+Viagra,135413523,G04BE03,viagra
+Vibativ,9812715,J01XA03,vibativ
+Vilazodone Hydrochloride,6918313,N06AX21,vilazodone hydrochloride
+VIMOVO,,M01AE52,vimovo
+Vimpat,219078,N03AX18,vimpat
+VinCRIStine Sulfate,249332,L01CA02,vincristine sulfate
+Viracept,64143,J05AE04,viracept
+Viramune,4463,J05AG01,viramune
+Vitamin D,,,vitamin d
+Vitranol,135398658,B03BB01;V04CX02,vitranol
+Vitrexyl,135398658,B03BB01;V04CX02,vitrexyl
+Vivelle-Dot,5757,G03CA03,vivelle-dot
+Vivlodex,54677470,M01AC06,vivlodex
+Vogelxo,6013,G03BA03,vogelxo
+VOLTAREN,5018304,M01AB05,voltaren
+Vonoprazan,15981397,A02BC08,vonoprazan
+Voraxaze,,V03AB31,voraxaze
+Voriconazole,71616,J02AC03,voriconazole
+Vosevi,129011857,,vosevi
+VUSION,4189,D01AC02;S02AA13;G01AF04;J02AB01;A07AC01;A01AB09,vusion
+VyLibra,9571023,,vylibra
+VYTORIN,9832423,C10BA02,vytorin
+Vyvanse,11597697,N06BA12,vyvanse
+Warfarin,54678486,B01AA03,warfarin
+Warfarin Sodium,16204922,B01AA03,warfarin sodium
+WEGOVY,56843331,A10BJ06,wegovy
+Welchol,,C10AC06,welchol
+Wixela Inhub,56841124,R03AK06,wixela inhub
+Xadago,131682,N04BD03,xadago
+Xalkori,11626560,L01ED01;L01XE16,xalkori
+Xanax,2118,N05BA12,xanax
+Xanthine,1188,,xanthine
+Xarelto,9875401,B01AF01,xarelto
+Xatmep,126941,L04AX03;L01BA01,xatmep
+XELJANZ,10174505,L04AA29,xeljanz
+Xeloda,60953,L01BC06,xeloda
+XELSTRYM,5826,N06BA02,xelstrym
+Xenical,3034010,A08AB01,xenical
+Xenleta,86346053,J01XX08,xenleta
+XHANCE,444036,R03AK06,xhance
+XIFAXAN,6436173,A07AA11;D06AX11,xifaxan
+XIGDUO,85470863,A10BD15,xigduo
+XTAMPZA,5284603,N02AA05,xtampza
+XULANE,44151751,,xulane
+XYOSTED,9416,,xyosted
+Yargesa,51634,A16AX06,yargesa
+Yasmin,147740,G03AA12,yasmin
+Yaz,,G03AA12,yaz
+Yosprala,16099592,"B01AC06, A02BC01",yosprala
+YUSIMRY,,L04AB04,yusimry
+ZAFEMY,44151751,,zafemy
+Zafirlukast,5717,R03DC01,zafirlukast
+Zaleplon,5719,N05CF03,zaleplon
+Zanaflex,114869,M03BX02,zanaflex
+ZANTAC,47909,A02BA02,zantac
+Zarah,147740,,zarah
+Zavesca,51634,A16AX06,zavesca
+Zegerid,4594,A02BC01,zegerid
+Zegerid with Magnesium Hydroxide,4594,A02BC01;G04BX01;A02AA04,zegerid with magnesium hydroxide
+ZELAPAR,26758,N04BD01,zelapar
+ZENATANE,5282379,D10BA01;D10AD04,zenatane
+Zenzedi,5825,N06BA02,zenzedi
+ZEPATIER,91669168,J05AP54,zepatier
+Zestril,5362119,C09AA03,zestril
+Zetia,150311,C10AX09,zetia
+ZIAGEN,441300,J05AF06,ziagen
+Ziclopro,5018304,,ziclopro
+Zidovudine,35370,J05AF01,zidovudine
+Zileuton,60490,,zileuton
+Zilretta,6436,,zilretta
+Ziprasidone,60854,N05AE04,ziprasidone
+ziprasidone hydrochloride,219099,N05AE04,ziprasidone hydrochloride
+ziprasidone mesylate,656685,N05AE04,ziprasidone mesylate
+ZIPSOR,23667642,M01AB05,zipsor
+Zirabev,,L01XC07,zirabev
+ZITHROMAX,447043,J01FA10;S01AA26,zithromax
+Zmax,447043,J01FA10;S01AA26,zmax
+Zoledronic acid,68740,M05BA08,zoledronic acid
+ZOLINZA,5311,L01XH01,zolinza
+zolmiptriptan,60857,N02CC03,zolmiptriptan
+Zolmitriptan,60857,N02CC03,zolmitriptan
+Zolmitriptan OD,60857,N02CC03,zolmitriptan od
+ZOLOFT,63009,N06AB06,zoloft
+Zolpidem,5732,N05CF02,zolpidem
+ZOLPIDEM TARTRATE,441338,N05CF02,zolpidem tartrate
+ZOMACTON,,H01AC01,zomacton
+ZOMIG,60857,N02CC03,zomig
+Zonalon,6419921,N06AA12,zonalon
+Zonisamide,5734,N03AX15,zonisamide
+Zorcaine,32170,N01BB58;N01BB08,zorcaine
+Zortress,6442177,L01XE10;L01EG02;L04AH02,zortress
+Zorvolex,3033,M01AB05;D11AX18;M02AA15;S01BC03,zorvolex
+ZORYVE,449193,R03DX07;R03DX08;D05AX06,zoryve
+Zosyn,23724843,J01CR05,zosyn
+Zumandimine,147740,,zumandimine
+Zyprexa,135398745,N05AH03,zyprexa
+Zyvox,441401,J01XX08,zyvox
